@@ -1,0 +1,422 @@
+{
+  "count": 38438,
+  "C": {
+    "total": 38438,
+    "types": {
+      "SPLIT": {
+        "n": 9746,
+        "match": 7288,
+        "new": 2458,
+        "EMPTY": 0,
+        "exact": 6692,
+        "flags": {
+          "result": 390,
+          "draw": 19,
+          "control": 174
+        },
+        "guarantees": {
+          "dead": 232,
+          "off": 120,
+          "live": 21,
+          "identical": 6
+        },
+        "outcomes": {
+          "play": 9353,
+          "blue": 209,
+          "draw": 19,
+          "red": 165
+        }
+      },
+      "SAME": {
+        "n": 604,
+        "match": 1,
+        "new": 603,
+        "EMPTY": 0,
+        "exact": 0,
+        "flags": {
+          "result": 438,
+          "control": 90
+        },
+        "guarantees": {
+          "off": 604,
+          "moves": 80,
+          "dead": 603,
+          "live": 45,
+          "identical": 80
+        },
+        "outcomes": {
+          "play": 568,
+          "blue": 36
+        }
+      },
+      "EMPTY": {
+        "n": 6856,
+        "match": 0,
+        "new": 0,
+        "EMPTY": 6856,
+        "exact": 0,
+        "flags": {},
+        "guarantees": {},
+        "outcomes": {
+          "red": 2062,
+          "play": 2778,
+          "blue": 2012,
+          "draw": 4
+        }
+      },
+      "UNIQUE": {
+        "n": 21232,
+        "match": 18218,
+        "new": 3014,
+        "EMPTY": 0,
+        "exact": 15303,
+        "flags": {
+          "control": 314,
+          "result": 663
+        },
+        "guarantees": {
+          "off": 3828,
+          "dead": 2696,
+          "moves": 1325,
+          "live": 1537,
+          "identical": 1742
+        },
+        "outcomes": {
+          "red": 6857,
+          "play": 12347,
+          "blue": 1874,
+          "draw": 154
+        }
+      }
+    },
+    "ends": {
+      "DOMINIUM-next": 24316,
+      "COMMAND-next": 730,
+      "elimination": 12829,
+      "DOMINIUM": 563
+    },
+    "oldLoss": {
+      "dead": 3531,
+      "off": 4552,
+      "moves": 1405,
+      "live": 1603,
+      "identical": 1828
+    },
+    "checks": 115314,
+    "twoBattles": 4542,
+    "contacts": 9506,
+    "examples": {
+      "SPLIT-new": {
+        "n": 6,
+        "length": 4
+      },
+      "SPLIT-match": {
+        "n": 8,
+        "length": 3
+      },
+      "SPLIT-result": {
+        "n": 6,
+        "length": 4
+      },
+      "SPLIT-draw": {
+        "n": 6,
+        "length": 4
+      },
+      "SPLIT-dead": {
+        "n": 7,
+        "length": 5
+      },
+      "SPLIT-off": {
+        "n": 41239,
+        "length": 5
+      },
+      "SAME-new": {
+        "n": 20,
+        "length": 4
+      },
+      "SAME-off": {
+        "n": 20,
+        "length": 4
+      },
+      "SAME-moves": {
+        "n": 11611,
+        "length": 5
+      },
+      "SAME-dead": {
+        "n": 20,
+        "length": 4
+      },
+      "SAME-live": {
+        "n": 19,
+        "length": 6
+      },
+      "SAME-identical": {
+        "n": 11611,
+        "length": 5
+      },
+      "SAME-result": {
+        "n": 20,
+        "length": 4
+      },
+      "SAME-control": {
+        "n": 22,
+        "length": 4
+      },
+      "SPLIT-control": {
+        "n": 312,
+        "length": 4
+      },
+      "EMPTY-EMPTY": {
+        "n": 25,
+        "length": 3
+      },
+      "UNIQUE-match": {
+        "n": 316,
+        "length": 1
+      },
+      "UNIQUE-new": {
+        "n": 407,
+        "length": 3
+      },
+      "UNIQUE-off": {
+        "n": 407,
+        "length": 3
+      },
+      "UNIQUE-dead": {
+        "n": 407,
+        "length": 3
+      },
+      "UNIQUE-moves": {
+        "n": 633,
+        "length": 3
+      },
+      "UNIQUE-live": {
+        "n": 407,
+        "length": 3
+      },
+      "UNIQUE-identical": {
+        "n": 407,
+        "length": 3
+      },
+      "UNIQUE-control": {
+        "n": 53810,
+        "length": 4
+      },
+      "UNIQUE-result": {
+        "n": 6758,
+        "length": 3
+      },
+      "SPLIT-live": {
+        "n": 9033,
+        "length": 5
+      },
+      "SPLIT-identical": {
+        "n": 27628,
+        "length": 7
+      },
+      "SAME-match": {
+        "n": 41301,
+        "length": 6
+      }
+    }
+  },
+  "D": {
+    "total": 38438,
+    "types": {
+      "SPLIT": {
+        "n": 9746,
+        "match": 7288,
+        "new": 2458,
+        "EMPTY": 0,
+        "exact": 6692,
+        "flags": {
+          "result": 1,
+          "control": 87
+        },
+        "guarantees": {
+          "dead": 232,
+          "off": 120,
+          "live": 21,
+          "identical": 6
+        },
+        "outcomes": {
+          "play": 9742,
+          "blue": 2,
+          "red": 2
+        }
+      },
+      "SAME": {
+        "n": 604,
+        "match": 0,
+        "new": 604,
+        "EMPTY": 0,
+        "exact": 0,
+        "flags": {
+          "control": 180,
+          "result": 402
+        },
+        "guarantees": {
+          "off": 604,
+          "dead": 604
+        },
+        "outcomes": {
+          "play": 604
+        }
+      },
+      "EMPTY": {
+        "n": 6856,
+        "match": 0,
+        "new": 0,
+        "EMPTY": 6856,
+        "exact": 0,
+        "flags": {},
+        "guarantees": {},
+        "outcomes": {
+          "play": 6855,
+          "red": 1
+        }
+      },
+      "UNIQUE": {
+        "n": 21232,
+        "match": 18095,
+        "new": 3137,
+        "EMPTY": 0,
+        "exact": 15303,
+        "flags": {
+          "control": 263,
+          "result": 608
+        },
+        "guarantees": {
+          "off": 3828,
+          "dead": 2844,
+          "moves": 1421,
+          "live": 1476,
+          "identical": 1833
+        },
+        "outcomes": {
+          "red": 6857,
+          "play": 12402,
+          "blue": 1819,
+          "draw": 154
+        }
+      }
+    },
+    "ends": {
+      "DOMINIUM-next": 28699,
+      "COMMAND-next": 904,
+      "elimination": 8405,
+      "DOMINIUM": 430
+    },
+    "oldLoss": {
+      "dead": 3680,
+      "off": 4552,
+      "moves": 1421,
+      "live": 1497,
+      "identical": 1839
+    },
+    "checks": 115314,
+    "twoBattles": 4447,
+    "contacts": 0,
+    "examples": {
+      "SPLIT-new": {
+        "n": 6,
+        "length": 4
+      },
+      "SPLIT-match": {
+        "n": 8,
+        "length": 3
+      },
+      "SPLIT-dead": {
+        "n": 7,
+        "length": 5
+      },
+      "SPLIT-off": {
+        "n": 41239,
+        "length": 5
+      },
+      "SAME-new": {
+        "n": 20,
+        "length": 4
+      },
+      "SAME-control": {
+        "n": 20,
+        "length": 4
+      },
+      "SAME-off": {
+        "n": 20,
+        "length": 4
+      },
+      "SAME-dead": {
+        "n": 20,
+        "length": 4
+      },
+      "SAME-result": {
+        "n": 20,
+        "length": 4
+      },
+      "EMPTY-EMPTY": {
+        "n": 25,
+        "length": 3
+      },
+      "UNIQUE-match": {
+        "n": 316,
+        "length": 1
+      },
+      "UNIQUE-new": {
+        "n": 407,
+        "length": 3
+      },
+      "UNIQUE-off": {
+        "n": 407,
+        "length": 3
+      },
+      "UNIQUE-dead": {
+        "n": 407,
+        "length": 3
+      },
+      "SPLIT-result": {
+        "n": 74,
+        "length": 4
+      },
+      "UNIQUE-moves": {
+        "n": 633,
+        "length": 3
+      },
+      "UNIQUE-live": {
+        "n": 407,
+        "length": 3
+      },
+      "UNIQUE-identical": {
+        "n": 407,
+        "length": 3
+      },
+      "UNIQUE-control": {
+        "n": 53810,
+        "length": 4
+      },
+      "UNIQUE-result": {
+        "n": 6758,
+        "length": 3
+      },
+      "SPLIT-live": {
+        "n": 9033,
+        "length": 5
+      },
+      "SPLIT-control": {
+        "n": 9205,
+        "length": 4
+      },
+      "SPLIT-identical": {
+        "n": 27628,
+        "length": 7
+      }
+    }
+  },
+  "different": {
+    "SPLIT": 1773,
+    "SAME": 604,
+    "EMPTY": 6812,
+    "UNIQUE": 317
+  },
+  "explain": {}
+}

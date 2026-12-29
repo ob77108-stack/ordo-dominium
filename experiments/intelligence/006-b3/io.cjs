@@ -1,0 +1,13 @@
+'use strict';
+const fs=require('node:fs'),z=require('node:zlib'),path=require('node:path');
+const dir=process.env.ARS_OUT||path.join(__dirname,'data');
+fs.mkdirSync(dir,{recursive:true});
+const file=k=>path.join(dir,k+'.json.gz');
+const save=(k,x)=>fs.writeFileSync(file(k),z.gzipSync(JSON.stringify(x)));
+const read=k=>JSON.parse(z.gunzipSync(fs.readFileSync(file(k))));
+const old=k=>require('./claritas/engine.cjs').read(k,true);
+const md=(k,a)=>fs.writeFileSync(__dirname+'/'+k+'.md',a.join('\n')+'\n');
+const n=(a,f)=>a.filter(f).length;
+const sum=(a,f)=>a.reduce((s,x)=>s+Number(f(x)),0);
+const seedOf=(seed,j,s)=>seed*104729+j*47+(s==='red'?0:13);
+module.exports={dir,file,save,read,old,md,n,sum,seedOf};

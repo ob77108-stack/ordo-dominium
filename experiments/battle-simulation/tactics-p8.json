@@ -1,0 +1,4077 @@
+{
+  "cases": {
+    "4454": {
+      "rows": [
+        [
+          "A6",
+          "red",
+          "carrier",
+          "D4",
+          "E5",
+          5
+        ],
+        [
+          "A8",
+          "red",
+          "frigate",
+          "G5",
+          "F3",
+          1
+        ],
+        [
+          "B5",
+          "red",
+          "corvette",
+          "E4",
+          "F3",
+          9
+        ],
+        [
+          "J3",
+          "blue",
+          "frigate",
+          "F3",
+          "D4",
+          14
+        ],
+        [
+          "J6",
+          "blue",
+          "carrier",
+          "E5",
+          "D4",
+          8
+        ],
+        [
+          "J9",
+          "blue",
+          "battlecruiser",
+          "G4",
+          "G5",
+          5
+        ]
+      ],
+      "fit": {
+        "prior": {
+          "active": true,
+          "holder": "blue",
+          "count": 1
+        },
+        "trigger": [
+          "J3",
+          "J6",
+          "J9"
+        ],
+        "counter": [
+          "A6",
+          "B5"
+        ]
+      },
+      "minimal": {
+        "checked": 603,
+        "smaller": 0
+      },
+      "variants": {
+        "n": 256,
+        "open": 36,
+        "ordinaryWin": 51,
+        "unfounded": 36,
+        "otherCA": 0
+      },
+      "baseline": {
+        "cuts": [],
+        "moves": [
+          "A6",
+          "A8",
+          "J6",
+          "J9"
+        ],
+        "dead": [
+          "B5",
+          "J3"
+        ],
+        "positions": [
+          [
+            "A6",
+            "E5"
+          ],
+          [
+            "A8",
+            "F3"
+          ],
+          [
+            "J6",
+            "D4"
+          ],
+          [
+            "J9",
+            "G5"
+          ]
+        ],
+        "stage": "DOMINIUM",
+        "control": "red"
+      },
+      "withOrder": {
+        "cuts": [
+          "A6",
+          "J3",
+          "J6"
+        ],
+        "moves": [
+          "A8",
+          "J9"
+        ],
+        "dead": [
+          "B5",
+          "J3"
+        ],
+        "positions": [
+          [
+            "A6",
+            "D4"
+          ],
+          [
+            "A8",
+            "F3"
+          ],
+          [
+            "J6",
+            "E5"
+          ],
+          [
+            "J9",
+            "G5"
+          ]
+        ],
+        "stage": "OPEN",
+        "candidate": {
+          "sizes": [
+            2,
+            2
+          ],
+          "control": "blue",
+          "eligible": true,
+          "stage": "END",
+          "score": {
+            "active": true,
+            "holder": "blue",
+            "count": 2,
+            "winner": "blue",
+            "reason": "DOMINIUM"
+          }
+        },
+        "alternatives": [
+          {
+            "sizes": [
+              1,
+              1
+            ],
+            "control": null,
+            "eligible": true,
+            "stage": "DOMINIUM",
+            "score": {
+              "active": true,
+              "holder": null,
+              "count": 0
+            }
+          },
+          {
+            "sizes": [
+              1,
+              1
+            ],
+            "control": null,
+            "eligible": true,
+            "stage": "DOMINIUM",
+            "score": {
+              "active": true,
+              "holder": null,
+              "count": 0
+            }
+          }
+        ]
+      },
+      "counter": {
+        "cuts": [],
+        "moves": [
+          "A8",
+          "J9"
+        ],
+        "dead": [
+          "A6",
+          "B5",
+          "J3",
+          "J6"
+        ],
+        "positions": [
+          [
+            "A8",
+            "F3"
+          ],
+          [
+            "J9",
+            "G5"
+          ]
+        ],
+        "stage": "DOMINIUM",
+        "control": null
+      }
+    },
+    "50988": {
+      "rows": [
+        [
+          "A2",
+          "red",
+          "battlecruiser",
+          "E7",
+          "E6",
+          15
+        ],
+        [
+          "A8",
+          "red",
+          "frigate",
+          "E4",
+          "D6",
+          14
+        ],
+        [
+          "B9",
+          "red",
+          "corvette",
+          "D7",
+          "E6",
+          12
+        ],
+        [
+          "J5",
+          "blue",
+          "battleship",
+          "C8",
+          "D7",
+          3
+        ],
+        [
+          "J9",
+          "blue",
+          "battlecruiser",
+          "E6",
+          "E7",
+          11
+        ],
+        [
+          "I8",
+          "blue",
+          "corvette",
+          "D6",
+          "E7",
+          13
+        ]
+      ],
+      "fit": {
+        "prior": {
+          "active": true,
+          "holder": "blue",
+          "count": 1
+        },
+        "trigger": [
+          "J5",
+          "J9",
+          "I8"
+        ],
+        "counter": [
+          "A2",
+          "A8",
+          "B9"
+        ]
+      },
+      "minimal": {
+        "checked": 540,
+        "smaller": 0
+      },
+      "variants": {
+        "n": 256,
+        "open": 36,
+        "ordinaryWin": 29,
+        "unfounded": 36,
+        "otherCA": 0
+      },
+      "baseline": {
+        "cuts": [],
+        "moves": [
+          "A2",
+          "A8",
+          "I8"
+        ],
+        "dead": [
+          "B9",
+          "J9"
+        ],
+        "positions": [
+          [
+            "A2",
+            "E6"
+          ],
+          [
+            "A8",
+            "D6"
+          ],
+          [
+            "I8",
+            "E7"
+          ],
+          [
+            "J5",
+            "C8"
+          ]
+        ],
+        "stage": "DOMINIUM",
+        "control": "red"
+      },
+      "withOrder": {
+        "cuts": [
+          "A2",
+          "B9",
+          "I8",
+          "J9"
+        ],
+        "moves": [
+          "A8",
+          "J5"
+        ],
+        "dead": [
+          "B9",
+          "I8"
+        ],
+        "positions": [
+          [
+            "A2",
+            "E7"
+          ],
+          [
+            "A8",
+            "D6"
+          ],
+          [
+            "J5",
+            "D7"
+          ],
+          [
+            "J9",
+            "E6"
+          ]
+        ],
+        "stage": "OPEN",
+        "candidate": {
+          "sizes": [
+            2,
+            2
+          ],
+          "control": "blue",
+          "eligible": true,
+          "stage": "END",
+          "score": {
+            "active": true,
+            "holder": "blue",
+            "count": 2,
+            "winner": "blue",
+            "reason": "DOMINIUM"
+          }
+        },
+        "alternatives": [
+          {
+            "sizes": [
+              1,
+              1
+            ],
+            "control": null,
+            "eligible": true,
+            "stage": "DOMINIUM",
+            "score": {
+              "active": true,
+              "holder": null,
+              "count": 0
+            }
+          },
+          {
+            "sizes": [
+              1,
+              1
+            ],
+            "control": null,
+            "eligible": true,
+            "stage": "DOMINIUM",
+            "score": {
+              "active": true,
+              "holder": null,
+              "count": 0
+            }
+          }
+        ]
+      },
+      "counter": {
+        "cuts": [],
+        "moves": [
+          "A8",
+          "J5"
+        ],
+        "dead": [
+          "A2",
+          "B9",
+          "I8",
+          "J9"
+        ],
+        "positions": [
+          [
+            "A8",
+            "D6"
+          ],
+          [
+            "J5",
+            "D7"
+          ]
+        ],
+        "stage": "DOMINIUM",
+        "control": null
+      }
+    },
+    "76928": {
+      "rows": [
+        [
+          "A2",
+          "red",
+          "battlecruiser",
+          "G5",
+          "F5",
+          6
+        ],
+        [
+          "A6",
+          "red",
+          "carrier",
+          "F3",
+          "G4",
+          1
+        ],
+        [
+          "B8",
+          "red",
+          "corvette",
+          "E4",
+          "F5",
+          4
+        ],
+        [
+          "J2",
+          "blue",
+          "battlecruiser",
+          "F5",
+          "G5",
+          5
+        ],
+        [
+          "J4",
+          "blue",
+          "cruiser",
+          "H6",
+          "G5",
+          2
+        ],
+        [
+          "J9",
+          "blue",
+          "battlecruiser",
+          "G4",
+          "G5",
+          6
+        ]
+      ],
+      "fit": {
+        "prior": {
+          "active": true,
+          "holder": "blue",
+          "count": 1
+        },
+        "trigger": [
+          "J2",
+          "J9"
+        ],
+        "counter": [
+          "A2",
+          "A6"
+        ]
+      },
+      "minimal": {
+        "checked": 603,
+        "smaller": 0
+      },
+      "variants": {
+        "n": 256,
+        "open": 30,
+        "ordinaryWin": 56,
+        "unfounded": 18,
+        "otherCA": 12
+      },
+      "baseline": {
+        "cuts": [],
+        "moves": [
+          "A2",
+          "A6",
+          "J4"
+        ],
+        "dead": [
+          "B8",
+          "J2",
+          "J9"
+        ],
+        "positions": [
+          [
+            "A2",
+            "F5"
+          ],
+          [
+            "A6",
+            "G4"
+          ],
+          [
+            "J4",
+            "G5"
+          ]
+        ],
+        "stage": "DOMINIUM",
+        "control": "red"
+      },
+      "withOrder": {
+        "cuts": [
+          "A2",
+          "J2"
+        ],
+        "moves": [
+          "A6",
+          "J9"
+        ],
+        "dead": [
+          "A2",
+          "B8",
+          "J4"
+        ],
+        "positions": [
+          [
+            "A6",
+            "G4"
+          ],
+          [
+            "J2",
+            "F5"
+          ],
+          [
+            "J9",
+            "G5"
+          ]
+        ],
+        "stage": "OPEN",
+        "candidate": {
+          "sizes": [
+            1,
+            2
+          ],
+          "control": "blue",
+          "eligible": true,
+          "stage": "END",
+          "score": {
+            "active": true,
+            "holder": "blue",
+            "count": 2,
+            "winner": "blue",
+            "reason": "DOMINIUM"
+          }
+        },
+        "alternatives": [
+          {
+            "sizes": [
+              2,
+              1
+            ],
+            "control": "red",
+            "eligible": true,
+            "stage": "DOMINIUM",
+            "score": {
+              "active": true,
+              "holder": "red",
+              "count": 1
+            }
+          },
+          {
+            "sizes": [
+              2,
+              1
+            ],
+            "control": "red",
+            "eligible": true,
+            "stage": "DOMINIUM",
+            "score": {
+              "active": true,
+              "holder": "red",
+              "count": 1
+            }
+          }
+        ]
+      },
+      "counter": {
+        "cuts": [],
+        "moves": [
+          "A6",
+          "B8",
+          "J2"
+        ],
+        "dead": [
+          "A2",
+          "J4",
+          "J9"
+        ],
+        "positions": [
+          [
+            "A6",
+            "G4"
+          ],
+          [
+            "B8",
+            "F5"
+          ],
+          [
+            "J2",
+            "G5"
+          ]
+        ],
+        "stage": "DOMINIUM",
+        "control": "red"
+      }
+    }
+  },
+  "draw": [
+    [
+      {
+        "board": [
+          [
+            "a",
+            "red",
+            "battlecruiser",
+            "E1"
+          ],
+          [
+            "x",
+            "blue",
+            "battleship",
+            "D1"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [],
+        "moves": [
+          "a",
+          "x"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E1"
+          ],
+          [
+            "x",
+            "attack",
+            "D1"
+          ]
+        ]
+      },
+      {
+        "board": [
+          [
+            "a",
+            "red",
+            "battlecruiser",
+            "D1"
+          ],
+          [
+            "x",
+            "blue",
+            "battleship",
+            "E1"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 1,
+        "completed": 2,
+        "distinct": 2,
+        "dead": [],
+        "moves": [
+          "a",
+          "x"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "D1"
+          ],
+          [
+            "x",
+            "attack",
+            "E1"
+          ]
+        ]
+      },
+      {
+        "board": [
+          [
+            "a",
+            "red",
+            "battlecruiser",
+            "E1"
+          ],
+          [
+            "x",
+            "blue",
+            "battleship",
+            "D1"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 2,
+        "completed": 3,
+        "distinct": 2,
+        "dead": [],
+        "moves": [
+          "a",
+          "x"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E1"
+          ],
+          [
+            "x",
+            "attack",
+            "D1"
+          ]
+        ]
+      },
+      {
+        "board": [
+          [
+            "a",
+            "red",
+            "battlecruiser",
+            "D1"
+          ],
+          [
+            "x",
+            "blue",
+            "battleship",
+            "E1"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 2,
+        "completed": 4,
+        "distinct": 2,
+        "dead": [],
+        "moves": [
+          "a",
+          "x"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "D1"
+          ],
+          [
+            "x",
+            "attack",
+            "E1"
+          ]
+        ]
+      },
+      {
+        "board": [
+          [
+            "a",
+            "red",
+            "battlecruiser",
+            "E1"
+          ],
+          [
+            "x",
+            "blue",
+            "battleship",
+            "D1"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0,
+          "winner": "draw",
+          "reason": "threefold"
+        },
+        "stage": "END",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 3,
+        "completed": 5,
+        "distinct": 2,
+        "dead": [],
+        "moves": [
+          "a",
+          "x"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E1"
+          ],
+          [
+            "x",
+            "attack",
+            "D1"
+          ]
+        ]
+      }
+    ],
+    [
+      {
+        "board": [
+          [
+            "a",
+            "red",
+            "battlecruiser",
+            "E1"
+          ],
+          [
+            "x",
+            "blue",
+            "battleship",
+            "D1"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [],
+        "moves": [
+          "a",
+          "x"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E1"
+          ],
+          [
+            "x",
+            "attack",
+            "D1"
+          ]
+        ]
+      },
+      {
+        "board": [
+          [
+            "a",
+            "red",
+            "battlecruiser",
+            "D1"
+          ],
+          [
+            "x",
+            "blue",
+            "battleship",
+            "E1"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 1,
+        "completed": 2,
+        "distinct": 2,
+        "dead": [],
+        "moves": [
+          "a",
+          "x"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "D1"
+          ],
+          [
+            "x",
+            "attack",
+            "E1"
+          ]
+        ]
+      },
+      {
+        "board": [
+          [
+            "a",
+            "red",
+            "battlecruiser",
+            "E1"
+          ],
+          [
+            "x",
+            "blue",
+            "battleship",
+            "D1"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 2,
+        "completed": 3,
+        "distinct": 2,
+        "dead": [],
+        "moves": [
+          "a",
+          "x"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E1"
+          ],
+          [
+            "x",
+            "attack",
+            "D1"
+          ]
+        ]
+      },
+      {
+        "board": [
+          [
+            "a",
+            "red",
+            "battlecruiser",
+            "D1"
+          ],
+          [
+            "x",
+            "blue",
+            "battleship",
+            "E1"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 2,
+        "completed": 4,
+        "distinct": 2,
+        "dead": [],
+        "moves": [
+          "a",
+          "x"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "D1"
+          ],
+          [
+            "x",
+            "attack",
+            "E1"
+          ]
+        ]
+      },
+      {
+        "board": [
+          [
+            "x",
+            "blue",
+            "battleship",
+            "E1"
+          ]
+        ],
+        "score": {
+          "winner": "blue",
+          "reason": "elimination"
+        },
+        "stage": "END",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 0,
+        "completed": 5,
+        "distinct": 2,
+        "dead": [
+          "a"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E1"
+          ]
+        ]
+      }
+    ],
+    [
+      {
+        "board": [
+          [
+            "a",
+            "red",
+            "battlecruiser",
+            "E1"
+          ],
+          [
+            "x",
+            "blue",
+            "battleship",
+            "D1"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [],
+        "moves": [
+          "a",
+          "x"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E1"
+          ],
+          [
+            "x",
+            "attack",
+            "D1"
+          ]
+        ]
+      },
+      {
+        "board": [
+          [
+            "a",
+            "red",
+            "battlecruiser",
+            "D1"
+          ],
+          [
+            "x",
+            "blue",
+            "battleship",
+            "E1"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 1,
+        "completed": 2,
+        "distinct": 2,
+        "dead": [],
+        "moves": [
+          "a",
+          "x"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "D1"
+          ],
+          [
+            "x",
+            "attack",
+            "E1"
+          ]
+        ]
+      },
+      {
+        "board": [
+          [
+            "a",
+            "red",
+            "battlecruiser",
+            "E1"
+          ],
+          [
+            "x",
+            "blue",
+            "battleship",
+            "D1"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 2,
+        "completed": 3,
+        "distinct": 2,
+        "dead": [],
+        "moves": [
+          "a",
+          "x"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E1"
+          ],
+          [
+            "x",
+            "attack",
+            "D1"
+          ]
+        ]
+      },
+      {
+        "board": [
+          [
+            "a",
+            "red",
+            "battlecruiser",
+            "D1"
+          ],
+          [
+            "x",
+            "blue",
+            "battleship",
+            "E1"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 2,
+        "completed": 4,
+        "distinct": 2,
+        "dead": [],
+        "moves": [
+          "a",
+          "x"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "D1"
+          ],
+          [
+            "x",
+            "attack",
+            "E1"
+          ]
+        ]
+      },
+      {
+        "board": [
+          [
+            "x",
+            "blue",
+            "battleship",
+            "D1"
+          ]
+        ],
+        "score": {
+          "winner": "blue",
+          "reason": "elimination"
+        },
+        "stage": "END",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 0,
+        "completed": 5,
+        "distinct": 2,
+        "dead": [
+          "a"
+        ],
+        "moves": [
+          "x"
+        ],
+        "contributions": [
+          [
+            "x",
+            "attack",
+            "D1"
+          ]
+        ]
+      }
+    ]
+  ],
+  "air": [
+    {
+      "rush": {
+        "board": [
+          [
+            "b",
+            "red",
+            "corvette",
+            "E5"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": "red",
+          "count": 1
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "J10"
+          ]
+        ]
+      },
+      "evade": {
+        "board": [
+          [
+            "a",
+            "red",
+            "corvette",
+            "J10"
+          ],
+          [
+            "b",
+            "red",
+            "corvette",
+            "E5"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "I10"
+          ]
+        ],
+        "score": {
+          "active": false,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "COMMAND",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [],
+        "moves": [
+          "a",
+          "q"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "J10"
+          ],
+          [
+            "q",
+            "attack",
+            "I10"
+          ]
+        ]
+      },
+      "wingTrigger": {
+        "board": [
+          [
+            "b",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "C1"
+          ],
+          [
+            "x",
+            "blue",
+            "corvette",
+            "E5"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": "blue",
+          "count": 1
+        },
+        "stage": "DOMINIUM",
+        "spent": [
+          "blue"
+        ],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a",
+          "wing-blue"
+        ],
+        "moves": [
+          "x"
+        ],
+        "contributions": [
+          [
+            "x",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-blue",
+            "wing",
+            "E5"
+          ]
+        ]
+      },
+      "wingDelay": {
+        "board": [
+          [
+            "a",
+            "red",
+            "battleship",
+            "E5"
+          ],
+          [
+            "b",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "q",
+            "red",
+            "carrier",
+            "J10"
+          ],
+          [
+            "y",
+            "blue",
+            "corvette",
+            "J1"
+          ]
+        ],
+        "score": {
+          "active": false,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "COMMAND",
+        "spent": [
+          "red"
+        ],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "wing-red",
+          "x"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "x",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-red",
+            "wing",
+            "E5"
+          ]
+        ]
+      },
+      "afterLaunch": {
+        "board": [
+          [
+            "b",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "C1"
+          ],
+          [
+            "y",
+            "blue",
+            "corvette",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [
+          "blue"
+        ],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a",
+          "x"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-blue",
+            "wing",
+            "F5"
+          ]
+        ]
+      },
+      "both": {
+        "board": [
+          [
+            "b",
+            "red",
+            "carrier",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "C1"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [
+          "blue",
+          "red"
+        ],
+        "airborne": [],
+        "air": "A",
+        "include": true,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a",
+          "wing-blue",
+          "wing-red",
+          "x"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-red",
+            "wing",
+            "E5"
+          ],
+          [
+            "wing-blue",
+            "wing",
+            "E5"
+          ]
+        ]
+      },
+      "sectorEntry": {
+        "stage": "OPEN",
+        "reasons": [
+          "rescue-review"
+        ],
+        "completed": 0,
+        "distinct": 0
+      },
+      "sectorDelay": {
+        "stage": "OPEN",
+        "reasons": [
+          "rescue-review"
+        ],
+        "completed": 0,
+        "distinct": 0
+      },
+      "deny": [
+        {
+          "board": [
+            [
+              "b",
+              "red",
+              "battleship",
+              "E5"
+            ],
+            [
+              "c",
+              "red",
+              "corvette",
+              "A1"
+            ],
+            [
+              "d",
+              "red",
+              "corvette",
+              "B1"
+            ],
+            [
+              "q",
+              "blue",
+              "carrier",
+              "J10"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "D4"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": "red",
+            "count": 1
+          },
+          "stage": "DOMINIUM",
+          "spent": [],
+          "airborne": [],
+          "air": "A",
+          "include": true,
+          "occurrence": 1,
+          "completed": 1,
+          "distinct": 1,
+          "dead": [
+            "a"
+          ],
+          "moves": [],
+          "contributions": [
+            [
+              "a",
+              "attack",
+              "J10"
+            ]
+          ]
+        },
+        {
+          "board": [
+            [
+              "b",
+              "red",
+              "battleship",
+              "E5"
+            ],
+            [
+              "c",
+              "red",
+              "corvette",
+              "A1"
+            ],
+            [
+              "d",
+              "red",
+              "corvette",
+              "B1"
+            ],
+            [
+              "q",
+              "blue",
+              "carrier",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": "red",
+            "count": 2,
+            "winner": "red",
+            "reason": "DOMINIUM"
+          },
+          "stage": "END",
+          "spent": [],
+          "airborne": [],
+          "air": "A",
+          "include": true,
+          "occurrence": 0,
+          "completed": 2,
+          "distinct": 1,
+          "dead": [
+            "x"
+          ],
+          "moves": [],
+          "contributions": [
+            [
+              "x",
+              "attack",
+              "E5"
+            ]
+          ]
+        }
+      ],
+      "wait": [
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "stage": "DOMINIUM",
+          "spent": [],
+          "airborne": [],
+          "air": "A",
+          "include": true,
+          "occurrence": 1,
+          "completed": 1,
+          "distinct": 1,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        },
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "stage": "DOMINIUM",
+          "spent": [],
+          "airborne": [],
+          "air": "A",
+          "include": true,
+          "occurrence": 2,
+          "completed": 2,
+          "distinct": 1,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        },
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0,
+            "winner": "draw",
+            "reason": "threefold"
+          },
+          "stage": "END",
+          "spent": [],
+          "airborne": [],
+          "air": "A",
+          "include": true,
+          "occurrence": 3,
+          "completed": 3,
+          "distinct": 1,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        }
+      ]
+    },
+    {
+      "rush": {
+        "board": [
+          [
+            "b",
+            "red",
+            "corvette",
+            "E5"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": false,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "J10"
+          ]
+        ]
+      },
+      "evade": {
+        "board": [
+          [
+            "a",
+            "red",
+            "corvette",
+            "J10"
+          ],
+          [
+            "b",
+            "red",
+            "corvette",
+            "E5"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "I10"
+          ]
+        ],
+        "score": {
+          "active": false,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "COMMAND",
+        "spent": [],
+        "airborne": [],
+        "air": "A",
+        "include": false,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [],
+        "moves": [
+          "a",
+          "q"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "J10"
+          ],
+          [
+            "q",
+            "attack",
+            "I10"
+          ]
+        ]
+      },
+      "wingTrigger": {
+        "board": [
+          [
+            "b",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "C1"
+          ],
+          [
+            "x",
+            "blue",
+            "corvette",
+            "E5"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [
+          "blue"
+        ],
+        "airborne": [],
+        "air": "A",
+        "include": false,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a",
+          "wing-blue"
+        ],
+        "moves": [
+          "x"
+        ],
+        "contributions": [
+          [
+            "x",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-blue",
+            "wing",
+            "E5"
+          ]
+        ]
+      },
+      "wingDelay": {
+        "board": [
+          [
+            "a",
+            "red",
+            "battleship",
+            "E5"
+          ],
+          [
+            "b",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "q",
+            "red",
+            "carrier",
+            "J10"
+          ],
+          [
+            "y",
+            "blue",
+            "corvette",
+            "J1"
+          ]
+        ],
+        "score": {
+          "active": false,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "COMMAND",
+        "spent": [
+          "red"
+        ],
+        "airborne": [],
+        "air": "A",
+        "include": false,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "wing-red",
+          "x"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "x",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-red",
+            "wing",
+            "E5"
+          ]
+        ]
+      },
+      "afterLaunch": {
+        "board": [
+          [
+            "b",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "C1"
+          ],
+          [
+            "y",
+            "blue",
+            "corvette",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [
+          "blue"
+        ],
+        "airborne": [],
+        "air": "A",
+        "include": false,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a",
+          "x"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-blue",
+            "wing",
+            "F5"
+          ]
+        ]
+      },
+      "both": {
+        "board": [
+          [
+            "b",
+            "red",
+            "carrier",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "C1"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [
+          "blue",
+          "red"
+        ],
+        "airborne": [],
+        "air": "A",
+        "include": false,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a",
+          "wing-blue",
+          "wing-red",
+          "x"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-red",
+            "wing",
+            "E5"
+          ],
+          [
+            "wing-blue",
+            "wing",
+            "E5"
+          ]
+        ]
+      },
+      "sectorEntry": {
+        "stage": "OPEN",
+        "reasons": [
+          "rescue-review"
+        ],
+        "completed": 0,
+        "distinct": 0
+      },
+      "sectorDelay": {
+        "stage": "OPEN",
+        "reasons": [
+          "rescue-review"
+        ],
+        "completed": 0,
+        "distinct": 0
+      },
+      "deny": [
+        {
+          "board": [
+            [
+              "b",
+              "red",
+              "battleship",
+              "E5"
+            ],
+            [
+              "c",
+              "red",
+              "corvette",
+              "A1"
+            ],
+            [
+              "d",
+              "red",
+              "corvette",
+              "B1"
+            ],
+            [
+              "q",
+              "blue",
+              "carrier",
+              "J10"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "D4"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "stage": "DOMINIUM",
+          "spent": [],
+          "airborne": [],
+          "air": "A",
+          "include": false,
+          "occurrence": 1,
+          "completed": 1,
+          "distinct": 1,
+          "dead": [
+            "a"
+          ],
+          "moves": [],
+          "contributions": [
+            [
+              "a",
+              "attack",
+              "J10"
+            ]
+          ]
+        },
+        {
+          "board": [
+            [
+              "b",
+              "red",
+              "battleship",
+              "E5"
+            ],
+            [
+              "c",
+              "red",
+              "corvette",
+              "A1"
+            ],
+            [
+              "d",
+              "red",
+              "corvette",
+              "B1"
+            ],
+            [
+              "q",
+              "blue",
+              "carrier",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": "red",
+            "count": 1
+          },
+          "stage": "DOMINIUM",
+          "spent": [],
+          "airborne": [],
+          "air": "A",
+          "include": false,
+          "occurrence": 1,
+          "completed": 2,
+          "distinct": 2,
+          "dead": [
+            "x"
+          ],
+          "moves": [],
+          "contributions": [
+            [
+              "x",
+              "attack",
+              "E5"
+            ]
+          ]
+        },
+        {
+          "board": [
+            [
+              "b",
+              "red",
+              "battleship",
+              "E5"
+            ],
+            [
+              "c",
+              "red",
+              "corvette",
+              "A1"
+            ],
+            [
+              "d",
+              "red",
+              "corvette",
+              "B1"
+            ],
+            [
+              "q",
+              "blue",
+              "carrier",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": "red",
+            "count": 2,
+            "winner": "red",
+            "reason": "DOMINIUM"
+          },
+          "stage": "END",
+          "spent": [],
+          "airborne": [],
+          "air": "A",
+          "include": false,
+          "occurrence": 0,
+          "completed": 3,
+          "distinct": 2,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        }
+      ],
+      "wait": [
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "stage": "DOMINIUM",
+          "spent": [],
+          "airborne": [],
+          "air": "A",
+          "include": false,
+          "occurrence": 1,
+          "completed": 1,
+          "distinct": 1,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        },
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "stage": "DOMINIUM",
+          "spent": [],
+          "airborne": [],
+          "air": "A",
+          "include": false,
+          "occurrence": 2,
+          "completed": 2,
+          "distinct": 1,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        },
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0,
+            "winner": "draw",
+            "reason": "threefold"
+          },
+          "stage": "END",
+          "spent": [],
+          "airborne": [],
+          "air": "A",
+          "include": false,
+          "occurrence": 3,
+          "completed": 3,
+          "distinct": 1,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        }
+      ]
+    },
+    {
+      "rush": {
+        "board": [
+          [
+            "b",
+            "red",
+            "corvette",
+            "E5"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": "red",
+          "count": 1
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "B",
+        "include": true,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "J10"
+          ]
+        ]
+      },
+      "evade": {
+        "board": [
+          [
+            "a",
+            "red",
+            "corvette",
+            "J10"
+          ],
+          [
+            "b",
+            "red",
+            "corvette",
+            "E5"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "I10"
+          ]
+        ],
+        "score": {
+          "active": false,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "COMMAND",
+        "spent": [],
+        "airborne": [],
+        "air": "B",
+        "include": true,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [],
+        "moves": [
+          "a",
+          "q"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "J10"
+          ],
+          [
+            "q",
+            "attack",
+            "I10"
+          ]
+        ]
+      },
+      "wingTrigger": {
+        "board": [
+          [
+            "b",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "C1"
+          ],
+          [
+            "x",
+            "blue",
+            "corvette",
+            "E5"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": "blue",
+          "count": 1
+        },
+        "stage": "DOMINIUM",
+        "spent": [
+          "blue"
+        ],
+        "airborne": [],
+        "air": "B",
+        "include": true,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a",
+          "wing-blue"
+        ],
+        "moves": [
+          "x"
+        ],
+        "contributions": [
+          [
+            "x",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-blue",
+            "wing",
+            "E5"
+          ]
+        ]
+      },
+      "wingDelay": {
+        "board": [
+          [
+            "a",
+            "red",
+            "battleship",
+            "E5"
+          ],
+          [
+            "b",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "q",
+            "red",
+            "carrier",
+            "J10"
+          ],
+          [
+            "y",
+            "blue",
+            "corvette",
+            "J1"
+          ]
+        ],
+        "score": {
+          "active": false,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "COMMAND",
+        "spent": [
+          "red"
+        ],
+        "airborne": [],
+        "air": "B",
+        "include": true,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "wing-red",
+          "x"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "x",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-red",
+            "wing",
+            "E5"
+          ]
+        ]
+      },
+      "afterLaunch": {
+        "board": [
+          [
+            "b",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "C1"
+          ],
+          [
+            "y",
+            "blue",
+            "corvette",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [
+          "blue"
+        ],
+        "airborne": [],
+        "air": "B",
+        "include": true,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a",
+          "x"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-blue",
+            "wing",
+            "F5"
+          ]
+        ]
+      },
+      "both": {
+        "board": [
+          [
+            "b",
+            "red",
+            "carrier",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "C1"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [
+          "blue",
+          "red"
+        ],
+        "airborne": [],
+        "air": "B",
+        "include": true,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a",
+          "wing-blue",
+          "wing-red",
+          "x"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-red",
+            "wing",
+            "E5"
+          ],
+          [
+            "wing-blue",
+            "wing",
+            "E5"
+          ]
+        ]
+      },
+      "sectorEntry": {
+        "stage": "OPEN",
+        "reasons": [
+          "rescue-review"
+        ],
+        "completed": 0,
+        "distinct": 0
+      },
+      "sectorDelay": {
+        "stage": "OPEN",
+        "reasons": [
+          "rescue-review"
+        ],
+        "completed": 0,
+        "distinct": 0
+      },
+      "deny": [
+        {
+          "board": [
+            [
+              "b",
+              "red",
+              "battleship",
+              "E5"
+            ],
+            [
+              "c",
+              "red",
+              "corvette",
+              "A1"
+            ],
+            [
+              "d",
+              "red",
+              "corvette",
+              "B1"
+            ],
+            [
+              "q",
+              "blue",
+              "carrier",
+              "J10"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "D4"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": "red",
+            "count": 1
+          },
+          "stage": "DOMINIUM",
+          "spent": [],
+          "airborne": [],
+          "air": "B",
+          "include": true,
+          "occurrence": 1,
+          "completed": 1,
+          "distinct": 1,
+          "dead": [
+            "a"
+          ],
+          "moves": [],
+          "contributions": [
+            [
+              "a",
+              "attack",
+              "J10"
+            ]
+          ]
+        },
+        {
+          "board": [
+            [
+              "c",
+              "red",
+              "corvette",
+              "A1"
+            ],
+            [
+              "d",
+              "red",
+              "corvette",
+              "B1"
+            ],
+            [
+              "q",
+              "blue",
+              "carrier",
+              "J10"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "E5"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": "blue",
+            "count": 1
+          },
+          "stage": "DOMINIUM",
+          "spent": [
+            "blue"
+          ],
+          "airborne": [],
+          "air": "B",
+          "include": true,
+          "occurrence": 1,
+          "completed": 2,
+          "distinct": 2,
+          "dead": [
+            "b",
+            "wing-blue"
+          ],
+          "moves": [
+            "x"
+          ],
+          "contributions": [
+            [
+              "x",
+              "attack",
+              "E5"
+            ],
+            [
+              "wing-blue",
+              "wing",
+              "E5"
+            ]
+          ]
+        },
+        {
+          "board": [
+            [
+              "c",
+              "red",
+              "corvette",
+              "A1"
+            ],
+            [
+              "d",
+              "red",
+              "corvette",
+              "B1"
+            ],
+            [
+              "q",
+              "blue",
+              "carrier",
+              "J10"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "E5"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": "blue",
+            "count": 2,
+            "winner": "blue",
+            "reason": "DOMINIUM"
+          },
+          "stage": "END",
+          "spent": [
+            "blue"
+          ],
+          "airborne": [],
+          "air": "B",
+          "include": true,
+          "occurrence": 0,
+          "completed": 3,
+          "distinct": 2,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        }
+      ],
+      "wait": [
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "stage": "DOMINIUM",
+          "spent": [],
+          "airborne": [],
+          "air": "B",
+          "include": true,
+          "occurrence": 1,
+          "completed": 1,
+          "distinct": 1,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        },
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "stage": "DOMINIUM",
+          "spent": [],
+          "airborne": [],
+          "air": "B",
+          "include": true,
+          "occurrence": 2,
+          "completed": 2,
+          "distinct": 1,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        },
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "stage": "DOMINIUM",
+          "spent": [
+            "red"
+          ],
+          "airborne": [],
+          "air": "B",
+          "include": true,
+          "occurrence": 1,
+          "completed": 3,
+          "distinct": 2,
+          "dead": [],
+          "moves": [],
+          "contributions": [
+            [
+              "wing-red",
+              "wing",
+              "E5"
+            ]
+          ]
+        },
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "stage": "DOMINIUM",
+          "spent": [
+            "red"
+          ],
+          "airborne": [],
+          "air": "B",
+          "include": true,
+          "occurrence": 2,
+          "completed": 4,
+          "distinct": 2,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        },
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0,
+            "winner": "draw",
+            "reason": "threefold"
+          },
+          "stage": "END",
+          "spent": [
+            "red"
+          ],
+          "airborne": [],
+          "air": "B",
+          "include": true,
+          "occurrence": 3,
+          "completed": 5,
+          "distinct": 2,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        }
+      ]
+    },
+    {
+      "rush": {
+        "board": [
+          [
+            "b",
+            "red",
+            "corvette",
+            "E5"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [],
+        "airborne": [],
+        "air": "B",
+        "include": false,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "J10"
+          ]
+        ]
+      },
+      "evade": {
+        "board": [
+          [
+            "a",
+            "red",
+            "corvette",
+            "J10"
+          ],
+          [
+            "b",
+            "red",
+            "corvette",
+            "E5"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "I10"
+          ]
+        ],
+        "score": {
+          "active": false,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "COMMAND",
+        "spent": [],
+        "airborne": [],
+        "air": "B",
+        "include": false,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [],
+        "moves": [
+          "a",
+          "q"
+        ],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "J10"
+          ],
+          [
+            "q",
+            "attack",
+            "I10"
+          ]
+        ]
+      },
+      "wingTrigger": {
+        "board": [
+          [
+            "b",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "C1"
+          ],
+          [
+            "x",
+            "blue",
+            "corvette",
+            "E5"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [
+          "blue"
+        ],
+        "airborne": [],
+        "air": "B",
+        "include": false,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a",
+          "wing-blue"
+        ],
+        "moves": [
+          "x"
+        ],
+        "contributions": [
+          [
+            "x",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-blue",
+            "wing",
+            "E5"
+          ]
+        ]
+      },
+      "wingDelay": {
+        "board": [
+          [
+            "a",
+            "red",
+            "battleship",
+            "E5"
+          ],
+          [
+            "b",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "q",
+            "red",
+            "carrier",
+            "J10"
+          ],
+          [
+            "y",
+            "blue",
+            "corvette",
+            "J1"
+          ]
+        ],
+        "score": {
+          "active": false,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "COMMAND",
+        "spent": [
+          "red"
+        ],
+        "airborne": [],
+        "air": "B",
+        "include": false,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "wing-red",
+          "x"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "x",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-red",
+            "wing",
+            "E5"
+          ]
+        ]
+      },
+      "afterLaunch": {
+        "board": [
+          [
+            "b",
+            "red",
+            "corvette",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "C1"
+          ],
+          [
+            "y",
+            "blue",
+            "corvette",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [
+          "blue"
+        ],
+        "airborne": [],
+        "air": "B",
+        "include": false,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a",
+          "x"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-blue",
+            "wing",
+            "F5"
+          ]
+        ]
+      },
+      "both": {
+        "board": [
+          [
+            "b",
+            "red",
+            "carrier",
+            "A1"
+          ],
+          [
+            "c",
+            "red",
+            "corvette",
+            "B1"
+          ],
+          [
+            "d",
+            "red",
+            "corvette",
+            "C1"
+          ],
+          [
+            "q",
+            "blue",
+            "carrier",
+            "J10"
+          ]
+        ],
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "stage": "DOMINIUM",
+        "spent": [
+          "blue",
+          "red"
+        ],
+        "airborne": [],
+        "air": "B",
+        "include": false,
+        "occurrence": 1,
+        "completed": 1,
+        "distinct": 1,
+        "dead": [
+          "a",
+          "wing-blue",
+          "wing-red",
+          "x"
+        ],
+        "moves": [],
+        "contributions": [
+          [
+            "a",
+            "attack",
+            "E5"
+          ],
+          [
+            "wing-red",
+            "wing",
+            "E5"
+          ],
+          [
+            "wing-blue",
+            "wing",
+            "E5"
+          ]
+        ]
+      },
+      "sectorEntry": {
+        "stage": "OPEN",
+        "reasons": [
+          "rescue-review"
+        ],
+        "completed": 0,
+        "distinct": 0
+      },
+      "sectorDelay": {
+        "stage": "OPEN",
+        "reasons": [
+          "rescue-review"
+        ],
+        "completed": 0,
+        "distinct": 0
+      },
+      "deny": [
+        {
+          "board": [
+            [
+              "b",
+              "red",
+              "battleship",
+              "E5"
+            ],
+            [
+              "c",
+              "red",
+              "corvette",
+              "A1"
+            ],
+            [
+              "d",
+              "red",
+              "corvette",
+              "B1"
+            ],
+            [
+              "q",
+              "blue",
+              "carrier",
+              "J10"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "D4"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "stage": "DOMINIUM",
+          "spent": [],
+          "airborne": [],
+          "air": "B",
+          "include": false,
+          "occurrence": 1,
+          "completed": 1,
+          "distinct": 1,
+          "dead": [
+            "a"
+          ],
+          "moves": [],
+          "contributions": [
+            [
+              "a",
+              "attack",
+              "J10"
+            ]
+          ]
+        },
+        {
+          "board": [
+            [
+              "c",
+              "red",
+              "corvette",
+              "A1"
+            ],
+            [
+              "d",
+              "red",
+              "corvette",
+              "B1"
+            ],
+            [
+              "q",
+              "blue",
+              "carrier",
+              "J10"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "E5"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": "blue",
+            "count": 1
+          },
+          "stage": "DOMINIUM",
+          "spent": [
+            "blue"
+          ],
+          "airborne": [],
+          "air": "B",
+          "include": false,
+          "occurrence": 1,
+          "completed": 2,
+          "distinct": 2,
+          "dead": [
+            "b",
+            "wing-blue"
+          ],
+          "moves": [
+            "x"
+          ],
+          "contributions": [
+            [
+              "x",
+              "attack",
+              "E5"
+            ],
+            [
+              "wing-blue",
+              "wing",
+              "E5"
+            ]
+          ]
+        },
+        {
+          "board": [
+            [
+              "c",
+              "red",
+              "corvette",
+              "A1"
+            ],
+            [
+              "d",
+              "red",
+              "corvette",
+              "B1"
+            ],
+            [
+              "q",
+              "blue",
+              "carrier",
+              "J10"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "E5"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": "blue",
+            "count": 2,
+            "winner": "blue",
+            "reason": "DOMINIUM"
+          },
+          "stage": "END",
+          "spent": [
+            "blue"
+          ],
+          "airborne": [],
+          "air": "B",
+          "include": false,
+          "occurrence": 0,
+          "completed": 3,
+          "distinct": 2,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        }
+      ],
+      "wait": [
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "stage": "DOMINIUM",
+          "spent": [],
+          "airborne": [],
+          "air": "B",
+          "include": false,
+          "occurrence": 1,
+          "completed": 1,
+          "distinct": 1,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        },
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "stage": "DOMINIUM",
+          "spent": [],
+          "airborne": [],
+          "air": "B",
+          "include": false,
+          "occurrence": 2,
+          "completed": 2,
+          "distinct": 1,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        },
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "stage": "DOMINIUM",
+          "spent": [
+            "red"
+          ],
+          "airborne": [],
+          "air": "B",
+          "include": false,
+          "occurrence": 1,
+          "completed": 3,
+          "distinct": 2,
+          "dead": [],
+          "moves": [],
+          "contributions": [
+            [
+              "wing-red",
+              "wing",
+              "E5"
+            ]
+          ]
+        },
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "stage": "DOMINIUM",
+          "spent": [
+            "red"
+          ],
+          "airborne": [],
+          "air": "B",
+          "include": false,
+          "occurrence": 2,
+          "completed": 4,
+          "distinct": 2,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        },
+        {
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "A1"
+            ],
+            [
+              "x",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0,
+            "winner": "draw",
+            "reason": "threefold"
+          },
+          "stage": "END",
+          "spent": [
+            "red"
+          ],
+          "airborne": [],
+          "air": "B",
+          "include": false,
+          "occurrence": 3,
+          "completed": 5,
+          "distinct": 2,
+          "dead": [],
+          "moves": [],
+          "contributions": []
+        }
+      ]
+    }
+  ]
+}

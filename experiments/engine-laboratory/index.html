@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="../../">
+<title>ENGINE LABORATORY · ORDO DOMINIUM</title>
+<link rel="stylesheet" href="experiments/engine-laboratory/lab.css">
+<script defer src="js/config.js"></script>
+<script defer src="js/board.js"></script>
+<script defer src="js/fleet.js"></script>
+<script defer src="js/space.js"></script>
+<script defer src="js/demo.js"></script>
+<script defer src="js/movement.js"></script>
+<script defer src="js/command.js"></script>
+<script defer src="js/timeline.js"></script>
+<script defer src="js/engine-profiles.js"></script>
+<script defer src="js/plasma.js"></script>
+<script defer src="experiments/engine-laboratory/lab.js"></script>
+</head>
+<body>
+<header>
+  <svg viewBox="0 0 52 52" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true">
+    <circle cx="26" cy="26" r="20"/><path d="M26 1v50M1 26h50M8 8l36 36M8 44L44 8" opacity=".6"/>
+    <path d="M26 4l10 34-10-8-10 8z" fill="#121f2b"/><path d="M26 4v26l-10 8z" fill="currentColor"/>
+  </svg>
+  <div><small>ORDO DOMINIUM &nbsp; / &nbsp; 005–A</small><h1>Engine Laboratory</h1></div>
+  <span id="status">Загрузка флотов…</span>
+</header>
+<nav aria-label="Режим просмотра">
+  <button value="one">Корабль</button><button value="pair" aria-pressed="true">Два флота</button>
+  <button value="fleet">Эскадра</button><button value="wings">Авиакрылья</button>
+  <button value="atlas">Атлас 14</button><button value="compare">До и после</button>
+  <button value="styles">Три варианта</button>
+</nav>
+<main>
+<section>
+  <div id="stage">
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <canvas id="view" aria-label="Просмотр двигателей. Перетаскивайте для смещения камеры"></canvas>
+  </div>
+  <div id="transport">
+    <button id="play" aria-label="Пауза">Ⅱ</button>
+    <output id="clock"></output>
+    <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Момент цикла">
+    <select id="rate" aria-label="Скорость просмотра">
+      <option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option>
+    </select>
+  </div>
+</section>
+<aside>
+  <label>Флот<select id="side"><option value="red">Красные</option><option value="blue">Синие</option></select></label>
+  <label>Класс<select id="type"></select></label>
+  <label>Интенсивность<select id="style"><option>SUBTLE</option><option selected>BALANCED</option><option>CINEMATIC</option></select></label>
+  <label>Движение<select id="mode">
+    <option value="cruise">Маршевая тяга</option><option value="idle">Покой</option>
+    <option value="pass">Разгон и торможение</option><option value="turn">Вираж</option>
+    <option value="spin">Поворот на месте</option>
+  </select></label>
+  <div class="scale"><label for="zoom">Камера</label><output id="scale"></output></div>
+  <input id="zoom" type="range" min="1" max="12" step=".1" value="8" aria-label="Масштаб камеры">
+  <div id="stops"><button value="0">Вписать</button><button value="1">1×</button><button value="2">2×</button><button value="4">4×</button><button value="8">8×</button><button value="12">12×</button></div>
+  <label class="check"><input type="checkbox" id="diagnose">Диагностика сопел</label>
+  <div id="details" hidden></div>
+  <p>Перетаскивание смещает камеру. Двойной щелчок возвращает общий вид. Пробел ставит просмотр на паузу.</p>
+</aside>
+</main>
+</body>
+</html>

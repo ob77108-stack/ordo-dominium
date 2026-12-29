@@ -1,0 +1,2119 @@
+{
+  "matrix": {
+    "fork": {
+      "plans": 256,
+      "sets": 64,
+      "changedBoards": 0,
+      "changedScores": 0
+    },
+    "twoIn": {
+      "plans": 256,
+      "sets": 64,
+      "changedBoards": 4,
+      "changedScores": 0
+    },
+    "four": {
+      "plans": 256,
+      "sets": 64,
+      "changedBoards": 0,
+      "changedScores": 0
+    },
+    "star": {
+      "plans": 256,
+      "sets": 64,
+      "changedBoards": 2,
+      "changedScores": 0
+    },
+    "relay": {
+      "plans": 25,
+      "sets": 16,
+      "changedBoards": 0,
+      "changedScores": 0
+    },
+    "tie": {
+      "plans": 10,
+      "sets": 8,
+      "changedBoards": 1,
+      "changedScores": 0
+    },
+    "unsupported": {
+      "plans": 80,
+      "sets": 32,
+      "changedBoards": 0,
+      "changedScores": 0
+    }
+  },
+  "examples": {
+    "relay": {
+      "rows": [
+        [
+          "A",
+          "red",
+          "corvette",
+          "D4",
+          "+B",
+          1
+        ],
+        [
+          "B",
+          "red",
+          "battlecruiser",
+          "E5",
+          "+C",
+          2
+        ],
+        [
+          "C",
+          "red",
+          "battleship",
+          "E6"
+        ],
+        [
+          "X",
+          "blue",
+          "battlecruiser",
+          "H5",
+          "E5",
+          1
+        ],
+        [
+          "Y",
+          "blue",
+          "carrier",
+          "F7",
+          "E6",
+          2
+        ]
+      ],
+      "active": [
+        "A",
+        "B",
+        "X",
+        "Y"
+      ],
+      "off": [],
+      "dead": [
+        "A",
+        "B",
+        "X",
+        "Y"
+      ],
+      "moves": [],
+      "identical": [
+        [
+          "C",
+          "E6"
+        ]
+      ],
+      "home": [],
+      "remote": [
+        "X",
+        "A",
+        "Y",
+        "B"
+      ],
+      "boundary": {
+        "sizes": [
+          1,
+          0
+        ],
+        "control": "red",
+        "eligible": false,
+        "stage": "END",
+        "score": {
+          "winner": "red",
+          "reason": "elimination"
+        },
+        "registered": false
+      }
+    },
+    "noA": {
+      "rows": [
+        [
+          "A",
+          "red",
+          "corvette",
+          "D4"
+        ],
+        [
+          "B",
+          "red",
+          "battlecruiser",
+          "E5",
+          "+C",
+          2
+        ],
+        [
+          "C",
+          "red",
+          "battleship",
+          "E6"
+        ],
+        [
+          "X",
+          "blue",
+          "battlecruiser",
+          "H5",
+          "E5",
+          1
+        ],
+        [
+          "Y",
+          "blue",
+          "carrier",
+          "F7",
+          "E6",
+          2
+        ]
+      ],
+      "active": [
+        "X",
+        "Y"
+      ],
+      "off": [
+        "B"
+      ],
+      "dead": [
+        "B",
+        "C",
+        "X"
+      ],
+      "moves": [
+        "Y"
+      ],
+      "identical": [
+        [
+          "A",
+          "D4"
+        ],
+        [
+          "Y",
+          "E6"
+        ]
+      ],
+      "home": [
+        "B",
+        "C"
+      ],
+      "remote": [
+        "X"
+      ],
+      "boundary": {
+        "sizes": [
+          1,
+          1
+        ],
+        "control": "blue",
+        "eligible": true,
+        "stage": "DOMINIUM",
+        "score": {
+          "active": true,
+          "holder": "blue",
+          "count": 1
+        },
+        "registered": true,
+        "occurrence": 1
+      }
+    },
+    "noB": {
+      "rows": [
+        [
+          "A",
+          "red",
+          "corvette",
+          "D4",
+          "+B",
+          1
+        ],
+        [
+          "B",
+          "red",
+          "battlecruiser",
+          "E5"
+        ],
+        [
+          "C",
+          "red",
+          "battleship",
+          "E6"
+        ],
+        [
+          "X",
+          "blue",
+          "battlecruiser",
+          "H5",
+          "E5",
+          1
+        ],
+        [
+          "Y",
+          "blue",
+          "carrier",
+          "F7",
+          "E6",
+          2
+        ]
+      ],
+      "active": [
+        "A",
+        "X",
+        "Y"
+      ],
+      "off": [],
+      "dead": [
+        "A",
+        "C",
+        "X"
+      ],
+      "moves": [
+        "Y"
+      ],
+      "identical": [
+        [
+          "B",
+          "E5"
+        ],
+        [
+          "Y",
+          "E6"
+        ]
+      ],
+      "home": [
+        "C"
+      ],
+      "remote": [
+        "X",
+        "A"
+      ],
+      "boundary": {
+        "sizes": [
+          1,
+          1
+        ],
+        "control": "blue",
+        "eligible": true,
+        "stage": "DOMINIUM",
+        "score": {
+          "active": true,
+          "holder": "blue",
+          "count": 1
+        },
+        "registered": true,
+        "occurrence": 1
+      }
+    },
+    "unsupported": {
+      "rows": [
+        [
+          "A",
+          "red",
+          "battlecruiser",
+          "A1",
+          "+B",
+          1
+        ],
+        [
+          "B",
+          "red",
+          "battlecruiser",
+          "D1",
+          "+C",
+          2
+        ],
+        [
+          "C",
+          "red",
+          "carrier",
+          "D4"
+        ],
+        [
+          "X",
+          "blue",
+          "battlecruiser",
+          "J1",
+          "D1",
+          1
+        ],
+        [
+          "Y",
+          "blue",
+          "battlecruiser",
+          "J4",
+          "D4",
+          2
+        ],
+        [
+          "Z",
+          "blue",
+          "battleship",
+          "A4",
+          "A1",
+          3
+        ]
+      ],
+      "active": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "off": [
+        "A",
+        "B"
+      ],
+      "dead": [
+        "A",
+        "B",
+        "X",
+        "Y"
+      ],
+      "moves": [
+        "Z"
+      ],
+      "identical": [
+        [
+          "C",
+          "D4"
+        ],
+        [
+          "Z",
+          "A1"
+        ]
+      ],
+      "home": [
+        "A",
+        "B"
+      ],
+      "remote": [
+        "X",
+        "Y"
+      ],
+      "boundary": {
+        "sizes": [
+          1,
+          1
+        ],
+        "control": null,
+        "eligible": true,
+        "stage": "DOMINIUM",
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0
+        },
+        "registered": true,
+        "occurrence": 1
+      }
+    },
+    "twoIn": {
+      "rows": [
+        [
+          "A",
+          "red",
+          "corvette",
+          "D4",
+          "+B",
+          1
+        ],
+        [
+          "B",
+          "red",
+          "battlecruiser",
+          "E5",
+          "+C",
+          2
+        ],
+        [
+          "C",
+          "red",
+          "battleship",
+          "E6"
+        ],
+        [
+          "D",
+          "red",
+          "corvette",
+          "F4",
+          "+B",
+          3
+        ],
+        [
+          "X",
+          "blue",
+          "battlecruiser",
+          "H5",
+          "E5",
+          1
+        ],
+        [
+          "Y",
+          "blue",
+          "carrier",
+          "F7",
+          "E6",
+          2
+        ],
+        [
+          "Z",
+          "blue",
+          "battleship",
+          "C3",
+          "D4",
+          3
+        ]
+      ],
+      "active": [
+        "B",
+        "D",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "off": [
+        "A"
+      ],
+      "dead": [
+        "A",
+        "B",
+        "D",
+        "X",
+        "Y"
+      ],
+      "moves": [
+        "Z"
+      ],
+      "identical": [
+        [
+          "C",
+          "E6"
+        ],
+        [
+          "Z",
+          "D4"
+        ]
+      ],
+      "home": [
+        "A"
+      ],
+      "remote": [
+        "X",
+        "D",
+        "Y",
+        "B"
+      ],
+      "boundary": {
+        "sizes": [
+          1,
+          1
+        ],
+        "control": "red",
+        "eligible": true,
+        "stage": "DOMINIUM",
+        "score": {
+          "active": true,
+          "holder": "red",
+          "count": 1
+        },
+        "registered": true,
+        "occurrence": 1
+      }
+    },
+    "fork": {
+      "rows": [
+        [
+          "A",
+          "red",
+          "corvette",
+          "D4",
+          "+B",
+          1
+        ],
+        [
+          "B",
+          "red",
+          "battlecruiser",
+          "E5",
+          "+C",
+          2
+        ],
+        [
+          "C",
+          "red",
+          "battleship",
+          "E6"
+        ],
+        [
+          "D",
+          "red",
+          "corvette",
+          "F5",
+          "+C",
+          3
+        ],
+        [
+          "X",
+          "blue",
+          "battlecruiser",
+          "E3",
+          "E5",
+          1
+        ],
+        [
+          "Y",
+          "blue",
+          "carrier",
+          "F7",
+          "E6",
+          2
+        ],
+        [
+          "Z",
+          "blue",
+          "battleship",
+          "C3",
+          "D4",
+          3
+        ]
+      ],
+      "active": [
+        "D",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "off": [
+        "A",
+        "B"
+      ],
+      "dead": [
+        "A",
+        "B",
+        "D",
+        "X",
+        "Y"
+      ],
+      "moves": [
+        "Z"
+      ],
+      "identical": [
+        [
+          "C",
+          "E6"
+        ],
+        [
+          "Z",
+          "D4"
+        ]
+      ],
+      "home": [
+        "A",
+        "B"
+      ],
+      "remote": [
+        "X",
+        "Y",
+        "D"
+      ],
+      "boundary": {
+        "sizes": [
+          1,
+          1
+        ],
+        "control": "red",
+        "eligible": true,
+        "stage": "DOMINIUM",
+        "score": {
+          "active": true,
+          "holder": "red",
+          "count": 1
+        },
+        "registered": true,
+        "occurrence": 1
+      }
+    },
+    "four": {
+      "rows": [
+        [
+          "A",
+          "red",
+          "corvette",
+          "D4",
+          "+B",
+          1
+        ],
+        [
+          "B",
+          "red",
+          "battlecruiser",
+          "E5",
+          "+C",
+          2
+        ],
+        [
+          "C",
+          "red",
+          "battleship",
+          "E6",
+          "+D",
+          3
+        ],
+        [
+          "D",
+          "red",
+          "cruiser",
+          "D7"
+        ],
+        [
+          "X",
+          "blue",
+          "battlecruiser",
+          "H5",
+          "E5",
+          1
+        ],
+        [
+          "Y",
+          "blue",
+          "carrier",
+          "F7",
+          "E6",
+          2
+        ],
+        [
+          "Z",
+          "blue",
+          "battleship",
+          "C3",
+          "D4",
+          3
+        ]
+      ],
+      "active": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "off": [
+        "A",
+        "B",
+        "C"
+      ],
+      "dead": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "moves": [
+        "Y",
+        "Z"
+      ],
+      "identical": [
+        [
+          "D",
+          "D7"
+        ],
+        [
+          "Y",
+          "E6"
+        ],
+        [
+          "Z",
+          "D4"
+        ]
+      ],
+      "home": [
+        "A",
+        "B",
+        "C"
+      ],
+      "remote": [
+        "X"
+      ],
+      "boundary": {
+        "sizes": [
+          1,
+          2
+        ],
+        "control": "blue",
+        "eligible": true,
+        "stage": "DOMINIUM",
+        "score": {
+          "active": true,
+          "holder": "blue",
+          "count": 1
+        },
+        "registered": true,
+        "occurrence": 1
+      }
+    },
+    "star": {
+      "rows": [
+        [
+          "A",
+          "red",
+          "carrier",
+          "E5"
+        ],
+        [
+          "B",
+          "red",
+          "corvette",
+          "D4",
+          "+A",
+          1
+        ],
+        [
+          "C",
+          "red",
+          "corvette",
+          "F4",
+          "+A",
+          2
+        ],
+        [
+          "D",
+          "red",
+          "battlecruiser",
+          "E2",
+          "+A",
+          3
+        ],
+        [
+          "X",
+          "blue",
+          "battlecruiser",
+          "E8",
+          "E5",
+          1
+        ],
+        [
+          "Y",
+          "blue",
+          "corvette",
+          "C3",
+          "D4",
+          2
+        ],
+        [
+          "Z",
+          "blue",
+          "corvette",
+          "G3",
+          "F4",
+          3
+        ]
+      ],
+      "active": [
+        "D",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "off": [
+        "B",
+        "C"
+      ],
+      "dead": [
+        "B",
+        "C",
+        "D",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "moves": [],
+      "identical": [
+        [
+          "A",
+          "E5"
+        ]
+      ],
+      "home": [
+        "B",
+        "C"
+      ],
+      "remote": [
+        "Y",
+        "Z",
+        "X",
+        "D"
+      ],
+      "boundary": {
+        "sizes": [
+          1,
+          0
+        ],
+        "control": "red",
+        "eligible": false,
+        "stage": "END",
+        "score": {
+          "winner": "red",
+          "reason": "elimination"
+        },
+        "registered": false
+      }
+    },
+    "tie": {
+      "rows": [
+        [
+          "A",
+          "red",
+          "corvette",
+          "D4",
+          "+B",
+          1
+        ],
+        [
+          "B",
+          "red",
+          "carrier",
+          "E5"
+        ],
+        [
+          "C",
+          "red",
+          "corvette",
+          "F4",
+          "+B",
+          2
+        ],
+        [
+          "X",
+          "blue",
+          "battlecruiser",
+          "E8",
+          "E5",
+          1
+        ]
+      ],
+      "active": [
+        "A",
+        "C",
+        "X"
+      ],
+      "off": [],
+      "dead": [
+        "A",
+        "X"
+      ],
+      "moves": [],
+      "identical": [
+        [
+          "B",
+          "E5"
+        ],
+        [
+          "C",
+          "F4"
+        ]
+      ],
+      "home": [],
+      "remote": [
+        "X",
+        "A"
+      ],
+      "boundary": {
+        "sizes": [
+          2,
+          0
+        ],
+        "control": "red",
+        "eligible": false,
+        "stage": "END",
+        "score": {
+          "winner": "red",
+          "reason": "elimination"
+        },
+        "registered": false
+      }
+    },
+    "reverseTie": {
+      "rows": [
+        [
+          "A",
+          "red",
+          "corvette",
+          "D4",
+          "+B",
+          2
+        ],
+        [
+          "B",
+          "red",
+          "carrier",
+          "E5"
+        ],
+        [
+          "C",
+          "red",
+          "corvette",
+          "F4",
+          "+B",
+          1
+        ],
+        [
+          "X",
+          "blue",
+          "battlecruiser",
+          "E8",
+          "E5",
+          1
+        ]
+      ],
+      "active": [
+        "A",
+        "C",
+        "X"
+      ],
+      "off": [],
+      "dead": [
+        "C",
+        "X"
+      ],
+      "moves": [],
+      "identical": [
+        [
+          "A",
+          "D4"
+        ],
+        [
+          "B",
+          "E5"
+        ]
+      ],
+      "home": [],
+      "remote": [
+        "X",
+        "C"
+      ],
+      "boundary": {
+        "sizes": [
+          2,
+          0
+        ],
+        "control": "red",
+        "eligible": false,
+        "stage": "END",
+        "score": {
+          "winner": "red",
+          "reason": "elimination"
+        },
+        "registered": false
+      }
+    },
+    "draw": {
+      "rows": [
+        [
+          "A",
+          "red",
+          "cruiser",
+          "D4",
+          "+B",
+          1
+        ],
+        [
+          "B",
+          "red",
+          "cruiser",
+          "E5"
+        ],
+        [
+          "X",
+          "blue",
+          "cruiser",
+          "C3",
+          "D4",
+          1
+        ],
+        [
+          "Y",
+          "blue",
+          "cruiser",
+          "F6",
+          "E5",
+          2
+        ]
+      ],
+      "active": [
+        "X",
+        "Y"
+      ],
+      "off": [
+        "A"
+      ],
+      "dead": [
+        "A",
+        "B",
+        "X",
+        "Y"
+      ],
+      "moves": [],
+      "identical": [],
+      "home": [
+        "A",
+        "B"
+      ],
+      "remote": [
+        "X",
+        "Y"
+      ],
+      "boundary": {
+        "sizes": [
+          0,
+          0
+        ],
+        "control": null,
+        "eligible": false,
+        "stage": "END",
+        "score": {
+          "winner": "draw",
+          "reason": "elimination"
+        },
+        "registered": false
+      }
+    },
+    "long": {
+      "rows": [
+        [
+          "r0",
+          "red",
+          "corvette",
+          "A1",
+          "+r1",
+          1
+        ],
+        [
+          "r1",
+          "red",
+          "corvette",
+          "B2",
+          "+r2",
+          2
+        ],
+        [
+          "r2",
+          "red",
+          "corvette",
+          "A3",
+          "+r3",
+          3
+        ],
+        [
+          "r3",
+          "red",
+          "corvette",
+          "B4",
+          "+r4",
+          4
+        ],
+        [
+          "r4",
+          "red",
+          "corvette",
+          "A5",
+          "+r5",
+          5
+        ],
+        [
+          "r5",
+          "red",
+          "corvette",
+          "B6",
+          "+r6",
+          6
+        ],
+        [
+          "r6",
+          "red",
+          "corvette",
+          "A7",
+          "+r7",
+          7
+        ],
+        [
+          "r7",
+          "red",
+          "corvette",
+          "B8",
+          "+r8",
+          8
+        ],
+        [
+          "r8",
+          "red",
+          "carrier",
+          "C9",
+          "+r9",
+          9
+        ],
+        [
+          "r9",
+          "red",
+          "battlecruiser",
+          "C10",
+          "+r10",
+          10
+        ],
+        [
+          "r10",
+          "red",
+          "battlecruiser",
+          "D10",
+          "+r11",
+          11
+        ],
+        [
+          "r11",
+          "red",
+          "battleship",
+          "E10",
+          "+r12",
+          12
+        ],
+        [
+          "r12",
+          "red",
+          "cruiser",
+          "F9",
+          "+r13",
+          13
+        ],
+        [
+          "r13",
+          "red",
+          "cruiser",
+          "G8",
+          "+r14",
+          14
+        ],
+        [
+          "r14",
+          "red",
+          "frigate",
+          "H7",
+          "+r15",
+          15
+        ],
+        [
+          "r15",
+          "red",
+          "frigate",
+          "J6"
+        ],
+        [
+          "idle",
+          "blue",
+          "corvette",
+          "J10"
+        ]
+      ],
+      "active": [
+        "r0",
+        "r1",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9"
+      ],
+      "off": [],
+      "dead": [],
+      "moves": [],
+      "identical": [
+        [
+          "idle",
+          "J10"
+        ],
+        [
+          "r0",
+          "A1"
+        ],
+        [
+          "r1",
+          "B2"
+        ],
+        [
+          "r10",
+          "D10"
+        ],
+        [
+          "r11",
+          "E10"
+        ],
+        [
+          "r12",
+          "F9"
+        ],
+        [
+          "r13",
+          "G8"
+        ],
+        [
+          "r14",
+          "H7"
+        ],
+        [
+          "r15",
+          "J6"
+        ],
+        [
+          "r2",
+          "A3"
+        ],
+        [
+          "r3",
+          "B4"
+        ],
+        [
+          "r4",
+          "A5"
+        ],
+        [
+          "r5",
+          "B6"
+        ],
+        [
+          "r6",
+          "A7"
+        ],
+        [
+          "r7",
+          "B8"
+        ],
+        [
+          "r8",
+          "C9"
+        ],
+        [
+          "r9",
+          "C10"
+        ]
+      ],
+      "home": [],
+      "remote": [],
+      "boundary": {
+        "sizes": [
+          16,
+          1
+        ],
+        "control": null,
+        "eligible": false,
+        "stage": "COMMAND",
+        "score": {
+          "active": false,
+          "holder": null,
+          "count": 0
+        },
+        "registered": true,
+        "occurrence": 1
+      }
+    }
+  },
+  "endings": {
+    "earlier": {
+      "log": [
+        {
+          "sizes": [
+            2,
+            1
+          ],
+          "control": "red",
+          "eligible": true,
+          "stage": "END",
+          "score": {
+            "active": true,
+            "holder": "red",
+            "count": 2,
+            "winner": "red",
+            "reason": "DOMINIUM"
+          },
+          "registered": false,
+          "completed": 1,
+          "board": [
+            [
+              "B",
+              "red",
+              "cruiser",
+              "E5"
+            ],
+            [
+              "C",
+              "red",
+              "corvette",
+              "F6"
+            ],
+            [
+              "Y",
+              "blue",
+              "battleship",
+              "F5"
+            ]
+          ],
+          "used": []
+        }
+      ],
+      "status": {
+        "completed": 1,
+        "distinct": 0,
+        "score": {
+          "active": true,
+          "holder": "red",
+          "count": 2,
+          "winner": "red",
+          "reason": "DOMINIUM"
+        },
+        "board": [
+          [
+            "B",
+            "red",
+            "cruiser",
+            "E5"
+          ],
+          [
+            "C",
+            "red",
+            "corvette",
+            "F6"
+          ],
+          [
+            "Y",
+            "blue",
+            "battleship",
+            "F5"
+          ]
+        ],
+        "used": [],
+        "ended": true,
+        "pending": false
+      }
+    },
+    "later": {
+      "log": [
+        {
+          "sizes": [
+            2,
+            1
+          ],
+          "control": "blue",
+          "eligible": true,
+          "stage": "DOMINIUM",
+          "score": {
+            "active": true,
+            "holder": "blue",
+            "count": 1
+          },
+          "registered": true,
+          "occurrence": 1,
+          "completed": 1,
+          "board": [
+            [
+              "A",
+              "red",
+              "corvette",
+              "D4"
+            ],
+            [
+              "B",
+              "red",
+              "cruiser",
+              "E5"
+            ],
+            [
+              "Y",
+              "blue",
+              "battleship",
+              "F5"
+            ]
+          ],
+          "used": []
+        }
+      ],
+      "status": {
+        "completed": 1,
+        "distinct": 1,
+        "score": {
+          "active": true,
+          "holder": "blue",
+          "count": 1
+        },
+        "board": [
+          [
+            "A",
+            "red",
+            "corvette",
+            "D4"
+          ],
+          [
+            "B",
+            "red",
+            "cruiser",
+            "E5"
+          ],
+          [
+            "Y",
+            "blue",
+            "battleship",
+            "F5"
+          ]
+        ],
+        "used": [],
+        "ended": false,
+        "pending": false
+      }
+    },
+    "win": {
+      "log": [
+        {
+          "sizes": [
+            1,
+            0
+          ],
+          "control": "red",
+          "eligible": false,
+          "stage": "END",
+          "score": {
+            "winner": "red",
+            "reason": "elimination"
+          },
+          "registered": false,
+          "completed": 1,
+          "board": [
+            [
+              "C",
+              "red",
+              "battleship",
+              "E6"
+            ]
+          ],
+          "used": []
+        }
+      ],
+      "status": {
+        "completed": 1,
+        "distinct": 0,
+        "score": {
+          "winner": "red",
+          "reason": "elimination"
+        },
+        "board": [
+          [
+            "C",
+            "red",
+            "battleship",
+            "E6"
+          ]
+        ],
+        "used": [],
+        "ended": true,
+        "pending": false
+      }
+    },
+    "draw": {
+      "log": [
+        {
+          "sizes": [
+            0,
+            0
+          ],
+          "control": null,
+          "eligible": false,
+          "stage": "END",
+          "score": {
+            "winner": "draw",
+            "reason": "elimination"
+          },
+          "registered": false,
+          "completed": 1,
+          "board": [],
+          "used": []
+        }
+      ],
+      "status": {
+        "completed": 1,
+        "distinct": 0,
+        "score": {
+          "winner": "draw",
+          "reason": "elimination"
+        },
+        "board": [],
+        "used": [],
+        "ended": true,
+        "pending": false
+      }
+    },
+    "dominium": {
+      "log": [
+        {
+          "sizes": [
+            3,
+            1
+          ],
+          "control": "red",
+          "eligible": true,
+          "stage": "END",
+          "score": {
+            "active": true,
+            "holder": "red",
+            "count": 2,
+            "winner": "red",
+            "reason": "DOMINIUM"
+          },
+          "registered": false,
+          "completed": 1,
+          "board": [
+            [
+              "A",
+              "red",
+              "corvette",
+              "D4"
+            ],
+            [
+              "B",
+              "red",
+              "battlecruiser",
+              "E5"
+            ],
+            [
+              "C",
+              "red",
+              "battleship",
+              "E6"
+            ],
+            [
+              "idle",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "used": []
+        }
+      ],
+      "status": {
+        "completed": 1,
+        "distinct": 0,
+        "score": {
+          "active": true,
+          "holder": "red",
+          "count": 2,
+          "winner": "red",
+          "reason": "DOMINIUM"
+        },
+        "board": [
+          [
+            "A",
+            "red",
+            "corvette",
+            "D4"
+          ],
+          [
+            "B",
+            "red",
+            "battlecruiser",
+            "E5"
+          ],
+          [
+            "C",
+            "red",
+            "battleship",
+            "E6"
+          ],
+          [
+            "idle",
+            "blue",
+            "corvette",
+            "J10"
+          ]
+        ],
+        "used": [],
+        "ended": true,
+        "pending": false
+      }
+    },
+    "withoutSupport": {
+      "log": [
+        {
+          "sizes": [
+            3,
+            1
+          ],
+          "control": "red",
+          "eligible": true,
+          "stage": "END",
+          "score": {
+            "active": true,
+            "holder": "red",
+            "count": 2,
+            "winner": "red",
+            "reason": "DOMINIUM"
+          },
+          "registered": false,
+          "completed": 1,
+          "board": [
+            [
+              "A",
+              "red",
+              "corvette",
+              "D4"
+            ],
+            [
+              "B",
+              "red",
+              "battlecruiser",
+              "E5"
+            ],
+            [
+              "C",
+              "red",
+              "battleship",
+              "E6"
+            ],
+            [
+              "idle",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "used": []
+        }
+      ],
+      "status": {
+        "completed": 1,
+        "distinct": 0,
+        "score": {
+          "active": true,
+          "holder": "red",
+          "count": 2,
+          "winner": "red",
+          "reason": "DOMINIUM"
+        },
+        "board": [
+          [
+            "A",
+            "red",
+            "corvette",
+            "D4"
+          ],
+          [
+            "B",
+            "red",
+            "battlecruiser",
+            "E5"
+          ],
+          [
+            "C",
+            "red",
+            "battleship",
+            "E6"
+          ],
+          [
+            "idle",
+            "blue",
+            "corvette",
+            "J10"
+          ]
+        ],
+        "used": [],
+        "ended": true,
+        "pending": false
+      }
+    },
+    "repeat": {
+      "log": [
+        {
+          "sizes": [
+            3,
+            1
+          ],
+          "control": null,
+          "eligible": true,
+          "stage": "DOMINIUM",
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "registered": true,
+          "occurrence": 1,
+          "completed": 1,
+          "board": [
+            [
+              "A",
+              "red",
+              "corvette",
+              "A2"
+            ],
+            [
+              "B",
+              "red",
+              "battlecruiser",
+              "B3"
+            ],
+            [
+              "C",
+              "red",
+              "battleship",
+              "B4"
+            ],
+            [
+              "idle",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "used": []
+        },
+        {
+          "sizes": [
+            3,
+            1
+          ],
+          "control": null,
+          "eligible": true,
+          "stage": "DOMINIUM",
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0
+          },
+          "registered": true,
+          "occurrence": 2,
+          "completed": 2,
+          "board": [
+            [
+              "A",
+              "red",
+              "corvette",
+              "A2"
+            ],
+            [
+              "B",
+              "red",
+              "battlecruiser",
+              "B3"
+            ],
+            [
+              "C",
+              "red",
+              "battleship",
+              "B4"
+            ],
+            [
+              "idle",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "used": []
+        },
+        {
+          "sizes": [
+            3,
+            1
+          ],
+          "control": null,
+          "eligible": true,
+          "stage": "END",
+          "score": {
+            "active": true,
+            "holder": null,
+            "count": 0,
+            "winner": "draw",
+            "reason": "threefold"
+          },
+          "registered": true,
+          "occurrence": 3,
+          "completed": 3,
+          "board": [
+            [
+              "A",
+              "red",
+              "corvette",
+              "A2"
+            ],
+            [
+              "B",
+              "red",
+              "battlecruiser",
+              "B3"
+            ],
+            [
+              "C",
+              "red",
+              "battleship",
+              "B4"
+            ],
+            [
+              "idle",
+              "blue",
+              "corvette",
+              "J10"
+            ]
+          ],
+          "used": []
+        }
+      ],
+      "status": {
+        "completed": 3,
+        "distinct": 1,
+        "score": {
+          "active": true,
+          "holder": null,
+          "count": 0,
+          "winner": "draw",
+          "reason": "threefold"
+        },
+        "board": [
+          [
+            "A",
+            "red",
+            "corvette",
+            "A2"
+          ],
+          [
+            "B",
+            "red",
+            "battlecruiser",
+            "B3"
+          ],
+          [
+            "C",
+            "red",
+            "battleship",
+            "B4"
+          ],
+          [
+            "idle",
+            "blue",
+            "corvette",
+            "J10"
+          ]
+        ],
+        "used": [],
+        "ended": true,
+        "pending": false
+      }
+    },
+    "blockedA": {
+      "log": [
+        {
+          "stage": "OPEN",
+          "registered": false,
+          "completed": 0
+        }
+      ],
+      "status": {
+        "completed": 0,
+        "distinct": 0,
+        "score": {
+          "active": true,
+          "holder": "blue",
+          "count": 1
+        },
+        "board": [
+          [
+            "A",
+            "red",
+            "battlecruiser",
+            "D1"
+          ],
+          [
+            "B",
+            "red",
+            "battlecruiser",
+            "F1"
+          ],
+          [
+            "X",
+            "blue",
+            "battlecruiser",
+            "E1"
+          ],
+          [
+            "p",
+            "blue",
+            "battleship",
+            "E5"
+          ],
+          [
+            "q",
+            "blue",
+            "corvette",
+            "D4"
+          ]
+        ],
+        "used": [],
+        "ended": false,
+        "pending": true
+      }
+    },
+    "blockedB": {
+      "log": [
+        {
+          "stage": "OPEN",
+          "registered": false,
+          "completed": 0
+        }
+      ],
+      "status": {
+        "completed": 0,
+        "distinct": 0,
+        "score": {
+          "active": true,
+          "holder": "blue",
+          "count": 1
+        },
+        "board": [
+          [
+            "A",
+            "red",
+            "battlecruiser",
+            "D1"
+          ],
+          [
+            "B",
+            "red",
+            "battlecruiser",
+            "F1"
+          ],
+          [
+            "X",
+            "blue",
+            "battlecruiser",
+            "E1"
+          ],
+          [
+            "p",
+            "blue",
+            "battleship",
+            "E5"
+          ],
+          [
+            "q",
+            "blue",
+            "corvette",
+            "D4"
+          ]
+        ],
+        "used": [],
+        "ended": false,
+        "pending": true
+      }
+    },
+    "wings": {
+      "log": [
+        {
+          "sizes": [
+            3,
+            2
+          ],
+          "control": "red",
+          "eligible": true,
+          "stage": "DOMINIUM",
+          "score": {
+            "active": true,
+            "holder": "red",
+            "count": 1
+          },
+          "registered": true,
+          "occurrence": 1,
+          "completed": 1,
+          "board": [
+            [
+              "a",
+              "red",
+              "carrier",
+              "E5"
+            ],
+            [
+              "b",
+              "red",
+              "corvette",
+              "D4"
+            ],
+            [
+              "c",
+              "red",
+              "cruiser",
+              "C4"
+            ],
+            [
+              "x",
+              "blue",
+              "carrier",
+              "H5"
+            ],
+            [
+              "z",
+              "blue",
+              "corvette",
+              "B3"
+            ]
+          ],
+          "used": [
+            "blue",
+            "red"
+          ]
+        }
+      ],
+      "status": {
+        "completed": 1,
+        "distinct": 1,
+        "score": {
+          "active": true,
+          "holder": "red",
+          "count": 1
+        },
+        "board": [
+          [
+            "a",
+            "red",
+            "carrier",
+            "E5"
+          ],
+          [
+            "b",
+            "red",
+            "corvette",
+            "D4"
+          ],
+          [
+            "c",
+            "red",
+            "cruiser",
+            "C4"
+          ],
+          [
+            "x",
+            "blue",
+            "carrier",
+            "H5"
+          ],
+          [
+            "z",
+            "blue",
+            "corvette",
+            "B3"
+          ]
+        ],
+        "used": [
+          "blue",
+          "red"
+        ],
+        "ended": false,
+        "pending": false
+      }
+    }
+  }
+}

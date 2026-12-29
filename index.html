@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ORDO DOMINIUM — EDITIO PRIMA · v0.6.0</title>
+<script>
+// Keep startup diagnostics available even if the browser cannot read adjacent files.
+function reportStartupError(reason) {
+  const show=()=>{
+    if(document.getElementById('startupError')) return;
+    const message=document.createElement('main');
+    message.id='startupError';
+    message.setAttribute('role','alert');
+    message.style.cssText='max-width:36em;margin:10vh auto;padding:24px;font:18px/1.6 system-ui';
+    message.textContent='Не удалось запустить ORDO DOMINIUM. '+reason+
+      '. Откройте index.html из полной папки игры или автономный файл offline/ORDO-DOMINIUM.html.';
+    document.body.replaceChildren(message);
+  };
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',show,{once:true});
+  else show();
+}
+addEventListener('error',event=>{
+  const node=event.target;
+  if(node instanceof HTMLScriptElement || node instanceof HTMLLinkElement)
+    reportStartupError('Нет доступа к '+(node.getAttribute('src')||node.getAttribute('href')));
+},true);
+</script>
+<link rel="stylesheet" href="css/main.css">
+<script defer src="js/config.js"></script>
+<script defer src="js/resources.js"></script>
+<script defer src="js/board.js"></script>
+<script defer src="js/fleet.js"></script>
+<script defer src="js/engine-profiles.js"></script>
+<script defer src="js/plasma.js"></script>
+<script defer src="js/camera.js"></script>
+<script defer src="js/input.js"></script>
+<script defer src="js/space.js"></script>
+<script defer src="js/movement.js"></script>
+<script defer src="js/command.js"></script>
+<script defer src="js/protocol.js"></script>
+<script defer src="js/battle.js"></script>
+<script defer src="js/plans.js"></script>
+<script defer src="js/renderer.js"></script>
+<script defer src="js/demo.js"></script>
+<script defer src="js/timeline.js"></script>
+<script defer src="js/player.js"></script>
+<script defer src="js/effects.js"></script>
+<script defer src="js/deployment.js"></script>
+<script defer src="js/game.js"></script>
+<script defer src="js/ui.js"></script>
+<script defer src="js/command-menu.js"></script>
+<script defer src="js/primus.generated.js"></script>
+<script defer src="js/intelligence.js"></script>
+<script defer src="js/intelligence-worker.js"></script>
+<script defer src="js/intelligence-controller.js"></script>
+<script defer src="js/modes.js"></script>
+<script defer src="js/audio.js"></script>
+<script defer src="js/academy.js"></script>
+<script defer src="js/main.js"></script>
+</head>
+<body>
+<canvas id="space" aria-hidden="true"></canvas>
+<canvas id="board" aria-label="Поле 10 на 10. Выберите корабль или клетку"></canvas>
+<header>
+<h1>Ordo Dominium</h1>
+<div id="dominium" hidden role="status">
+  <span class="control red" role="img"><i></i><i></i></span>
+  DOMINIUM
+  <span class="control blue" role="img"><i></i><i></i></span>
+</div>
+<div id="statusLine"><div id="phase" role="status">Развёртывание</div>
+<div id="initiative" hidden aria-live="polite"></div></div>
+</header>
+<aside id="red" aria-label="Флот Красных"></aside>
+<aside id="blue" aria-label="Флот Синих"></aside>
+<section id="commandMenu" hidden aria-labelledby="route">
+  <div class="menuHead"><strong id="route"></strong>
+    <button id="closeMenu" aria-label="Закрыть меню">×</button>
+  </div>
+  <div id="choices"></div>
+</section>
+<output id="selection"></output>
+<footer><button id="advance" disabled>В бой!</button>
+<button id="continue" hidden disabled>Следующий раунд</button></footer>
+<div id="tools"><span id="zoom">100%</span>
+<button id="home" aria-label="Общий обзор" title="Общий обзор (Home)">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9V3H9 M15 3H21V9 M21 15V21H15 M9 21H3V15"/><circle cx="12" cy="12" r="3"/></svg>
+</button></div>
+<button id="audioToggle" type="button" aria-label="Настройки звука" aria-controls="audioPanel" aria-expanded="false">♫</button>
+<section id="audioPanel" hidden aria-label="Настройки звука">
+  <strong>Звук</strong>
+  <label><input id="soundEnabled" type="checkbox"> Включить звук</label>
+  <label>Музыка <span id="musicValue" aria-hidden="true">10,5%</span><input id="musicVolume" type="range" min="0" max="100" step="0.5" value="10.5"></label>
+  <label>Эффекты <span id="effectsValue" aria-hidden="true">31,5%</span><input id="effectsVolume" type="range" min="0" max="100" step="0.5" value="31.5"></label>
+  <label>Своя музыка <input id="musicFile" type="file" accept=".mp3,.wav,.ogg,audio/mpeg,audio/wav,audio/ogg"></label>
+  <button id="musicDefault" type="button">Arrival</button>
+  <button id="musicPlay" type="button">Включить музыку</button>
+  <button id="musicStop" type="button">Остановить</button>
+  <small id="musicStatus" role="status">Arrival · штатная тема. Можно выбрать MP3, WAV или OGG.</small>
+</section>
+<dialog id="modes" aria-label="Главное меню">
+  <h1>Ordo Dominium</h1>
+  <section>
+    <button id="study">Академия флота</button>
+    <button id="solo" data-page="1">Против компьютера</button>
+    <button id="hotseat">Два игрока</button>
+  </section>
+  <section hidden>
+    <h2>Уровень противника</h2>
+    <button data-level="Cadet">Лейтенант · Lieutenant<small>Оценивает несколько вариантов хода</small></button>
+    <button data-level="Commander">Капитан · Captain<small>Сравнивает больше ответов вашего флота</small></button>
+    <button data-level="Admiral">Адмирал · Admiral<small>Рассматривает самый широкий круг планов</small></button>
+    <button data-page="0">Назад</button>
+  </section>
+  <section hidden>
+    <h2>Ваш флот</h2>
+    <button data-side="red">Красный флот</button>
+    <button data-side="blue">Синий флот</button>
+    <output hidden>Не удалось развернуть флот. Повторите выбор.</output>
+    <button data-page="1">Назад</button>
+  </section>
+</dialog>
+<dialog id="academy" aria-labelledby="studyTitle">
+  <div class="studyHead"><span id="studyNumber">ORDO DOMINIUM</span><button id="studyHome">Главное меню</button></div>
+  <h2 id="studyTitle">Академия флота</h2>
+  <div id="curriculum"></div>
+  <div id="lesson" hidden>
+    <div id="studyContent">
+      <div id="studyView">
+        <canvas id="studyBoard" aria-label="Учебное поле 10 на 10"></canvas>
+        <div id="hangar" hidden></div>
+      </div>
+      <div class="brief">
+        <p id="theory"></p>
+        <strong id="objective"></strong>
+        <p id="studyHint"></p>
+        <div id="studyFeedback" role="status"></div>
+      </div>
+    </div>
+    <div id="studyActions">
+      <button id="studyCheck">Проверить</button>
+      <div class="studyNav"><button id="studyAgain">Повторить</button><button id="studyList">Все дисциплины</button></div>
+    </div>
+  </div>
+</dialog>
+<div id="training" hidden><button id="quitTraining">К занятиям</button><button id="restartTraining">Заново</button></div>
+<dialog id="computerError" aria-label="Ошибка планирования">
+  <h2>Противник не смог завершить планирование</h2>
+  <button id="retry">Повторить расчёт</button>
+  <button id="leave">Завершить партию</button>
+</dialog>
+<dialog id="handover" aria-labelledby="passTitle">
+  <h2 id="passTitle">Передайте устройство игроку Синих</h2>
+  <button id="accept">Принять управление</button>
+</dialog>
+</body>
+</html>

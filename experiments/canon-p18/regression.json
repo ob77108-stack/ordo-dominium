@@ -1,0 +1,24 @@
+{
+  "total": 38438,
+  "strict": {
+    "SPLIT": 9746,
+    "SAME": 604,
+    "EMPTY": 6856,
+    "UNIQUE": 21232
+  },
+  "ends": {
+    "DOMINIUM-next": 24316,
+    "COMMAND-next": 730,
+    "elimination": 12829,
+    "DOMINIUM": 563
+  },
+  "transforms": 115314,
+  "components": 71997,
+  "rings": 19427,
+  "contacts": 11448,
+  "changed": {
+    "SAME": 603,
+    "UNIQUE": 3014
+  },
+  "unresolved": 0
+}

@@ -1,8 +1,10 @@
-# ORDO DOMINIUM — EDITIO PRIMA · v0.6.0
+# ORDO DOMINIUM — EDITIO PRIMA · v0.7.0 — LIBERTAS
 
 ## Размещение на GitHub Pages
 
-Игра работает как статический сайт. Сохраните регистр имён и относительные пути. В корне сайта должны лежать `index.html`, `assets/`, `css/` и `js/`. В репозитории сохраняйте полный исходный комплект, [лицензию](../LICENSE), [уведомления](../THIRD_PARTY_NOTICES.md) и [опись](LICENSE_INVENTORY.tsv). Для автономного запуска см. [README](../README.md).
+Эта инструкция относится к будущей публикации после авторского разрешения. Для теста на закрытом HTTPS-стенде требуется только статическая раздача каталога. Сохраняйте относительные пути и завершающий слеш в адресе. Выполните `node tools/build-precache.cjs --check` до размещения. Выдавайте `sw.js` и `precache.js` как JavaScript, а `manifest.webmanifest` как `application/manifest+json`. Не переписывайте содержимое файлов на сервере. Автономная копия проверяет их SHA-256.
+
+Игра работает как статический сайт. Сохраните регистр имён и относительные пути. В корне сайта должны лежать `index.html`, `assets/`, `css/`, `js/`, `manifest.webmanifest`, `sw.js` и `precache.js`. В репозитории сохраняйте полный исходный комплект, [лицензию](../LICENSE), [уведомления](../THIRD_PARTY_NOTICES.md) и [опись](LICENSE_INVENTORY.tsv). Для автономного запуска см. [README](../README.md).
 
 1. Проверьте состав опубликованной ветки. Убедитесь, что все файлы предназначены для открытого доступа. Автор и коммитер должны использовать разрешённые для публикации реквизиты.
 2. Администратор репозитория может открыть **Settings → Pages → Build and deployment**, выбрать **Deploy from a branch**, ветку **main** и каталог **/(root)**, затем нажать **Save**. Ветка уже должна существовать. [Выбор источника публикации](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).

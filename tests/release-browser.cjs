@@ -4,12 +4,13 @@ const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
 const {pathToFileURL}=require('node:url');
 (async()=>{
+  const host=process.env.PWA?await require('./libertas-server.cjs')():null;
   const browser=await chromium.launch({channel:'chrome'});
   try {
-    const page=await browser.newPage({offline:true,viewport:{width:1280,height:800}});
+    const page=await browser.newPage({offline:!host,viewport:{width:1280,height:800}});
     const errors=[];
     page.on('pageerror',e=>errors.push(String(e)));
-    page.on('request',r=>{if(/^https?:/.test(r.url()))errors.push(r.url());});
+    page.on('request',r=>{if(/^https?:/.test(r.url())&&!r.url().startsWith(host?.url))errors.push(r.url());});
     page.setDefaultTimeout(15000);
     await page.addInitScript(()=>{
       window.tracks=[];
@@ -21,8 +22,20 @@ const {pathToFileURL}=require('node:url');
       };
     });
     const click=q=>page.click(q);
-    await page.goto(pathToFileURL(process.env.GAME||'index.html').href);
+    if(host){
+      await page.goto(host.url);
+      await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
+      host.offline=true;
+      await page.context().setOffline(true);
+      await page.reload();
+      assert(await page.evaluate(()=>!!navigator.serviceWorker.controller));
+    }else await page.goto(pathToFileURL(process.env.GAME||'index.html').href);
     await page.waitForSelector('#modes[open]');
+    if(process.env.SEED) await page.evaluate(seed=>{
+      OD.Computer=class extends OD.Computer{
+        constructor(human,level){super(human,level,seed);}
+      };
+    },Number(process.env.SEED));
     await page.evaluate(()=>{
       const draw=OD.render,resolve=OD.Game.prototype.resolveBattle,plan=OD.computePlan;
       window.rounds=0;
@@ -94,5 +107,5 @@ const {pathToFileURL}=require('node:url');
     }
     assert.deepEqual(errors,[]);
     console.log(browser.version(),'complete');
-  }finally{await browser.close();}
+  }finally{host?.close();await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

@@ -7,6 +7,7 @@ const read=(file,encoding='utf8')=>fs.readFileSync(path.join(root,file),encoding
 function build() {
   const scripts=[],media=[];
   const html=read('index.html')
+    .replace(/<!-- web-only -->[\s\S]*?<!-- \/web-only -->/g,'')
     .replace(/<link rel="stylesheet" href="([^"]+)">/g,(_,file)=>'<style>\n'+read(file)+'\n</style>')
     .replace(/<script defer src="([^"]+)"><\/script>\s*/g,(_,file)=>{
       const source=read(file);

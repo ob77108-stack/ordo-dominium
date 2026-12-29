@@ -369,3 +369,10 @@ body:has(#academy[open]) > :not(#space,#academy) {visibility:hidden}
   #training {left:4px;top:auto;bottom:48px;display:grid}
   #training button {font-size:10px;padding:4px}
 }
+
+/* Installation and local storage are independent of the current fleet. */
+#libertas {margin:14px auto 0;max-width:31em;font:13px/1.45 system-ui;color:#c5d3df}
+#libertas summary {cursor:pointer;color:var(--gold);padding:6px;list-style:inside}
+#libertas p {margin:5px 0}
+#libertas button {padding:8px 14px;margin:6px 0}
+#libertas[data-error] summary {color:#ffb89b}

@@ -3,7 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ORDO DOMINIUM — EDITIO PRIMA · v0.6.0</title>
+<title>ORDO DOMINIUM — EDITIO PRIMA · v0.7.0 — LIBERTAS</title>
+<meta name="theme-color" content="#0b1828">
+<meta name="apple-mobile-web-app-title" content="ORDO DOMINIUM">
+<!-- web-only -->
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png">
+<link rel="icon" href="./assets/icons/ordo-192.png">
+<!-- /web-only -->
 <script>
 // Keep startup diagnostics available even if the browser cannot read adjacent files.
 function reportStartupError(reason) {
@@ -22,7 +29,7 @@ function reportStartupError(reason) {
 }
 addEventListener('error',event=>{
   const node=event.target;
-  if(node instanceof HTMLScriptElement || node instanceof HTMLLinkElement)
+  if((node instanceof HTMLScriptElement && !node.hasAttribute('data-optional')) || (node instanceof HTMLLinkElement && node.rel==='stylesheet'))
     reportStartupError('Нет доступа к '+(node.getAttribute('src')||node.getAttribute('href')));
 },true);
 </script>
@@ -58,6 +65,9 @@ addEventListener('error',event=>{
 <script defer src="js/audio.js"></script>
 <script defer src="js/academy.js"></script>
 <script defer src="js/main.js"></script>
+<!-- web-only -->
+<script defer data-optional src="js/offline.js"></script>
+<!-- /web-only -->
 </head>
 <body>
 <canvas id="space" aria-hidden="true"></canvas>

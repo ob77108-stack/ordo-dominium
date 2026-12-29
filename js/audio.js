@@ -8,6 +8,18 @@ OD.audio=(()=>{
   const state={enabled:saved.enabled??true,musicEnabled:saved.musicEnabled??true,musicVolume:saved.musicVolume??10.5,
     effectsVolume:saved.effectsVolume??31.5,playing:false,source:'Arrival'};
   const music=new Audio();
+  // Only expose playback progress on the built-in track, never a user's file.
+  let offlineStart=false;
+  music.addEventListener('loadstart',()=>{
+    offlineStart=location.protocol!=='file:' && !navigator.onLine && !!navigator.serviceWorker?.controller;
+  });
+  music.addEventListener('timeupdate',()=>{
+    if(offlineStart && !url && !music.paused && music.currentTime>0 && !navigator.onLine &&
+        music.currentSrc===new URL(builtIn,document.baseURI).href){
+      offlineStart=false;
+      document.dispatchEvent(new Event('arrival-progress'));
+    }
+  });
   music.loop=true;
   music.preload='none';
   // The portable WAV is decoded only on demand, within the play gesture.
